@@ -41,6 +41,7 @@ Common steps:
 - Jummah Khutbah: `PLdujDev9jtVZm37FyiWT_bX7Pt24b7gam` -> `jummah-khutbah.html`
 - Yaqeen Ka Safar: `PLdujDev9jtVYtRi2Ef_X85JaqfhMPT0Ai` -> `yaqeen-ka-safar-shorts.html` and `daily-shorts.js`
 - Islamic Knowledge: `PLTrTk_fdnvMA` -> `islamic-knowledge.html`
+- Dars Al-Mu'minun: `PLCEeq50AaFxI` -> `dars-e-quran-videos.html` (newly created, empty as of Dec 7 2026 — check for first video on future syncs)
 - Dars Al-Hajj: `PLA6KOT-d3OlQ` -> `dars-e-quran-videos.html`
 - Dars Al-Anbiya: `PLDDgYN8YRcIg` -> `dars-e-quran-videos.html`
 - Dars Taha: `PLf3p6vt-01vk` -> `dars-e-quran-videos.html`
