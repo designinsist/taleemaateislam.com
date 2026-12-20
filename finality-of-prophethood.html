@@ -59,7 +59,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
   <link rel="shortcut icon" href="/images/favicon.ico">
 
-  <link rel="preload" as="image" href="https://i.ytimg.com/vi/1WaerFqv15o/hqdefault.jpg" />
+  <link rel="preload" as="image" href="https://i.ytimg.com/vi/IFvKEDyUtcU/hqdefault.jpg" />
   <link rel="stylesheet" href="shared.css" />
   <style>
     .aqeedah-hero {
@@ -430,54 +430,13 @@
   </main>
 
   <div id="site-footer"></div>
+  <script src="video-library.js"></script>
 
   <script>
     (function () {
       'use strict';
 
-      var videos = [
-        { id: 'IFvKEDyUtcU', title: 'کفر کی اقسام | حصہ دوم | عقائدی وضاحت', categories: ['aqeedah', 'urdu'] },
-        { id: 'lHzmS9D-lrM', title: 'کفر کی اقسام | حصہ اول | علمی وضاحت', categories: ['aqeedah', 'urdu'] },
-        { id: 'RNaxJfwlodA', title: 'حضرت صدیقِ اکبرؓ اور تحفظِ ختمِ نبوت ﷺ', categories: ['aqeedah', 'urdu'] },
-        { id: '0hqarcA6gAU', title: 'قادیانی کفرِ زندقہ کی مثال | علمی جائزہ', categories: ['literature', 'urdu'] },
-        { id: 'q8EphiDP_6M', title: 'قادیانی خود اپنے آپ کو علیحدہ امت کہتے ہیں | علمی جائزہ', categories: ['literature', 'urdu'] },
-        { id: 'VVw7X2uYzM8', title: 'عام فہم باتوں کو الجھا کر پیش کرنا | قادیانی موقف کا علمی جائزہ', categories: ['literature', 'urdu'] },
-        { id: 'HQYvR0PbFM0', title: 'Praised by Mirza Ghulam Ahmad | The Verses of Qazi Akmal', categories: ['aqeedah', 'literature', 'english'] },
-        { id: '-3QOhC_1pGk', title: 'No Declaration of Disbelief Without Itmam-e-Hujjah | Educational Review', categories: ['aqeedah', 'literature', 'english'] },
-        { id: 'JeZm-a80ruc', title: 'Classifying Faith and Disbelief | Three Categories in Qadiani Doctrine', categories: ['aqeedah', 'literature', 'english'] },
-        { id: '8XGr4uU7YYw', title: 'The Claim of Superiority | Mirza Ghulam Ahmad as Zill-e-Kamil', categories: ['aqeedah', 'literature', 'english'] },
-        { id: 'oEicX4hr1ko', title: 'Redefining Itmam-e-Hujjah? | Mirza Nasir’s Defence Reviewed', categories: ['aqeedah', 'literature', 'english'] },
-        { id: '1WaerFqv15o', title: 'Demanding Equality? | Mirza Ghulam Ahmad and the Holy Prophet (PBUH)', categories: ['aqeedah', 'literature', 'english'] },
-        { id: 'XdnzVNx9l0M', title: 'مرزا کے منکر کے بارے میں قادیانی عقیدہ | علمی جائزہ', categories: ['literature', 'urdu'] },
-        { id: 'okWF12C3Eas', title: 'کل مسلمان کافر ہیں؟ | قادیانی لٹریچر کا علمی جائزہ', categories: ['literature', 'urdu'] },
-        { id: '-2_tOkxd1SU', title: 'The Doctrine of Legal Revelation | Claim to Shariat Reviewed', categories: ['aqeedah', 'literature', 'english'] },
-        { id: 'M3-6uCP7Xuw', title: 'Was Mirza Sahib’s Strategy Compared to the Path of Prophethood?', categories: ['aqeedah', 'literature', 'english'] },
-        { id: '9tg_QndYMcg', title: 'The Review of Religions on Non-Ahmadis | Salvation and Islamic Status Reviewed', categories: ['literature', 'english'] },
-        { id: 'SHLs8OIteCc', title: 'ابو جہل پر اتمامِ حجت؟ | مرزا ناصر احمد کے قول کا علمی جائزہ', categories: ['aqeedah', 'literature', 'urdu'] },
-        { id: 'fqJN5diRghk', title: 'The Review of Religions on Intermarriage and Funeral Prayers | Educational Review', categories: ['literature', 'english'] },
-        { id: 'hsSRAuooQi8', title: 'Conditioning the Faith of Muslims? | Mirza Ghulam Ahmad’s Response Reviewed', categories: ['aqeedah', 'literature', 'english'] },
-        { id: 'lL_CueAbylE', title: 'مرزا غلام احمد کو ظلِ کامل کہنے کا دعویٰ | علمی جائزہ', categories: ['aqeedah', 'literature', 'urdu'] },
-        { id: 'm0TJ3gcXMrE', title: 'Mirza Bashir-ud-Din on Prophethood After Prophet Muhammad ﷺ', categories: ['aqeedah', 'literature', 'english'] },
-        { id: '5c0BgW3wTC8', title: 'Declared Staunch Disbelievers? | Qadiani Verdict on Mainstream Muslims', categories: ['literature', 'english'] },
-        { id: 'VbDRjbeNsqw', title: 'مسلمانوں کے پیچھے نماز نہ ہونے کا قادیانی موقف | علمی جائزہ', categories: ['literature', 'urdu'] },
-        { id: 'zeauHV2BuWw', title: 'Declaration That Non-Ahmadis Are Not Muslims Is Clarified | Educational Review', categories: ['literature', 'english'] },
-        { id: 'odKAVHC8J7c', title: 'Funeral Prayer for Non-Ahmadi Children? | Qadiani Literature Review', categories: ['literature', 'english'] },
-        { id: 'J0vordQXCMA', title: 'Status of Those Who Did Not Enter Into Oath of Allegiance | Educational Review', categories: ['literature', 'english'] },
-        { id: 'eewhMhgFHZg', title: 'مجھ میں اور حضور ﷺ میں فرق نہ کرو؟ | قادیانی عبارت کا جائزہ', categories: ['aqeedah', 'literature', 'urdu'] },
-        { id: 'mQlmhOUD6Ls', title: 'Literal Prophet Claim? | Ghulam Ahmad and Khatm-e-Nabuwat Explained', categories: ['aqeedah', 'english'] },
-        { id: 'ch-cUj7YjIM', title: 'علماء کو کافر قرار دینے کا مطالبہ؟ | قادیانی موقف کی حقیقت', categories: ['literature', 'urdu'] },
-        { id: 'g4P6dwd9D3w', title: 'No Ahmadi Should Pray Behind a Non-Ahmadi? | Qadiani Literature Review', categories: ['literature', 'english'] },
-        { id: '-adCtbOH3yw', title: 'غیر احمدیوں کے ساتھ سلوک پر قادیانی موقف | علمی جائزہ', categories: ['literature', 'urdu'] },
-        { id: 'cdhFcaCXG04', title: 'Qadiani Proclamation on the Promised Messiah | Khatm-e-Nabuwat Explained', categories: ['aqeedah', 'literature', 'english'] },
-        { id: 'EPvxfZ-452g', title: 'Claim That Non-Ahmadis Are Non-Muslims | Khatm-e-Nabuwat Explained', categories: ['aqeedah', 'literature', 'english'] },
-        { id: 'h5136gWeasc', title: 'قادیانی جماعت مسلمانوں کے بارے میں کیا موقف رکھتی ہے؟ | علمی جائزہ', categories: ['literature', 'urdu'] },
-        { id: 'Pu699Qw4MDU', title: 'نبوت اللہ کی طرف سے ہے | کسی عمل سے نبی نہیں بنتا', categories: ['aqeedah', 'urdu'] },
-        { id: 'f70XnHSRgfM', title: 'قادیانیوں کو دعوتِ اسلام | نرمی اور خیر خواہی کے ساتھ پیغام', categories: ['dawah', 'urdu'] },
-        { id: 'IgCP4lLGhtw', title: 'نرمی سے دعوت کا کام کرنا | ختمِ نبوت ﷺ کا پیغام کیسے پہنچائیں؟', categories: ['dawah', 'urdu'] },
-        { id: '3LFRPlYhUOg', title: 'قرآن کی روشنی میں ختمِ نبوت ﷺ | قادیانی موقف کا علمی جائزہ', categories: ['aqeedah', 'literature', 'urdu'] },
-        { id: 'Qz8SC5GTr1o', title: 'قادیانی مرتد کیوں؟ | ختمِ نبوت کا بنیادی عقیدہ', categories: ['aqeedah', 'urdu'] },
-        { id: '0sQtciyNdes', title: 'Qadiani Belief Review: Only Mirza’s Followers Are Sayyid? | Scholar Muhammad Rizwan Aziz', categories: ['aqeedah', 'literature', 'english'] }
-      ];
+      var videos = window.videoLibrary["finality-of-prophethood.html"][0].videos;
 
       var grid = document.getElementById('videoGrid');
       var activeFilter = 'all';

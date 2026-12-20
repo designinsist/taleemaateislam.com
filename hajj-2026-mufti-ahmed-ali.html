@@ -705,6 +705,7 @@
   </main>
 
   <div id="site-footer"></div>
+  <script src="video-library.js"></script>
 
   <script>
     (function () {
@@ -753,86 +754,9 @@
       var shortsGrid = document.getElementById('hajj-short-grid');
       if (!shortsGrid) return;
 
-      var shorts = [
-        'rzNKtnl2RfI', 'Nx-JyQPfHXk', 'ZeKM3o3HqTQ', 'XU9nPB6xzPg', 'p9UUTdMB5XI',
-        'Cz9YIcrK6ow', 'ThPcRaec2NY', 'zCOk467_xd8', 'qi--R8blpMA', 'yU-Y32YF5bI',
-        'NZLrn5BeOVo', 'DxuENLJIRlY', 'xNsTbnFOc9w', 'g9aMi7VxN7k', 'uTSwtMl3yv8',
-        'JyVJ89yTKXg', 'YK8apdHyLqI', 'V6FKVS9JQ9c', 'GZ2UtSwP78g', 'QBnelw3A9OE',
-        'klojN6JLBL4', 'TCAQNnHu2ao', 'c6ORmyicmVo', '6AdlZ3wZfyo', 'vdmHpLzP8WA',
-        'metzLIjA1yQ', 'MmKx2HDBaXE', 'GLTG6r2Eu0Y', 'AbMdW6ciG18', 'H6gCZ4N0S1k',
-        'q4BTWxiltfY', 'KktwlLCwaFw', 'E1eXz0GVzi8', 'tk_VhRdtwvg', '9xfsJEwvqlo',
-        '9ihd8DRzM1I', 'NHZ0SbxFASE', 'evlSS9u8MIE', 'ku7uAPcUtbA', 'ddscNN5grP0',
-        'bsuKniu2_iE', 'IepVWRp1zU4', 'GkMgbFHGLiQ', 'jKICNVLiOt4', 'qB47P9KFmQo',
-        'Bso_bAvRiAo', 'cNRfC07lK8w', 'IdoTmopnFPY', 'iA4qEprrLxk', '37SE_73FYTg',
-        'yHB14b4JHq4', 'kMW7jx2RZYY', 'ZSirassUF0M', '5rmeG7wgPTY', '2hDZ5-apHqM',
-        'LnosbbJ0ZMI', 'PaD3a1QuE1E', 'CRBheeTkLjo', '9mbpsH9n7dg', 'jZbF-xtglzY',
-        'y2LBjUMRKIo', '1tLY0NEf3es'
-      ];
+      var shorts = window.videoLibrary["hajj-2026-mufti-ahmed-ali.html"][0].videos.map(item => item.id);
 
-      var shortTitles = {
-        "rzNKtnl2RfI": "مزدلفہ میں اپنی راحت کا خیال رکھیں",
-        "Nx-JyQPfHXk": "‎طوافِ زیارت پہلے کرنے پر احرام کی پابندیاں",
-        "ZeKM3o3HqTQ": "زیادہ طواف کا ثواب",
-        "XU9nPB6xzPg": "حلق یا قصر سے پہلے طوافِ زیارت",
-        "p9UUTdMB5XI": "حج میں توجہ اللہ کی طرف رکھیں",
-        "Cz9YIcrK6ow": "تینوں دن رمی نہ کرنے پر ایک ہی دم پڑے گا",
-        "ThPcRaec2NY": "تیرہ ذی الحج کی رمی کب واجب ہوگی؟",
-        "zCOk467_xd8": "کیا احرام کی چادر پر سلائی جائز ہے؟",
-        "qi--R8blpMA": "حج کے پانچ دن مختصر خاکہ!",
-        "yU-Y32YF5bI": "قربانی کے جانور کے ہر بال پر ثواب ہے",
-        "NZLrn5BeOVo": "اللہ کے عرش کے نیچے جگہ پانے والا عمل سورہ فاتحہ ، آیت الکرسی، آل عمران",
-        "DxuENLJIRlY": "عرفہ کے دن کان آنکھ اور زبان کی حفاظت",
-        "xNsTbnFOc9w": "عرفات میں بخشش حاصل کرنے کا طریقہ",
-        "g9aMi7VxN7k": "دنیا کے حجّاج میں پاکستان کی عزت الحمد للہ",
-        "uTSwtMl3yv8": "حاجی دل سے سچّی توبہ کیسے کریں !",
-        "JyVJ89yTKXg": "توجہ والی نماز کیسے ادا کریں",
-        "YK8apdHyLqI": "حضرت علی کی حضور PBUH کی طرف سے قربانی",
-        "V6FKVS9JQ9c": "قربانی کی شرعی حیثیت!",
-        "GZ2UtSwP78g": "‎خواتین کے لیے طوافِ زیارت اور مخصوص ایام",
-        "QBnelw3A9OE": "‎حج اور عمرہ کرنے والے اللہ تعالیٰ کا وفد ہیں",
-        "klojN6JLBL4": "‎دورانِ حج فوت ہونے والے کی شان",
-        "TCAQNnHu2ao": "Darbar-e-Nabi ﷺ mein Salam (نبی کریم ﷺ کے دربار میں سلام)",
-        "c6ORmyicmVo": "طوافِ زیارت میں آسانی",
-        "6AdlZ3wZfyo": "Nafli Saee (نفلی سعی)",
-        "vdmHpLzP8WA": "Sa'i ke Chakkar (سعی کے چار چکر فرض باقی واجب ہیں)",
-        "metzLIjA1yQ": "Tawaf ke baad Sa'i (طواف کے فوراً بعد سعی کرنا لازمی نہیں)",
-        "MmKx2HDBaXE": "Makkah mein Dua (مکہ مکرمہ میں دعا کہاں قبول ہوتی ہے)",
-        "GLTG6r2Eu0Y": "Idtiba Kya Hai? (اضطباع کیا ہے)",
-        "AbMdW6ciG18": "Umrah ka Tawaf (عمرے کا طواف)",
-        "H6gCZ4N0S1k": "Talbiyah Kab Band Karein (تلبیہ پڑھنا کب بند کریں)",
-        "q4BTWxiltfY": "Hajj mein Parda (حج میں پردہ)",
-        "KktwlLCwaFw": "Ihram mein Jaiz Kaam (احرام کی حالت میں کون سے کام کرنا جائز ہے)",
-        "E1eXz0GVzi8": "Talbiyah Parhne ka Tarika (تلبیہ کیسے پڑھیں)",
-        "tk_VhRdtwvg": "Ihram ke Nafl (احرام کے نفل کیسے پڑھیں)",
-        "9xfsJEwvqlo": "Niyat aur Talbiyah (احرام کے لئے نیت اور تلبیہ دونوں ضروری ہیں)",
-        "9ihd8DRzM1I": "Hajj ki Niyat (حج کی نیت کیسے کریں)⁩",
-        "NHZ0SbxFASE": "‎⁨حلال مال سے حج کرنا⁩",
-        "evlSS9u8MIE": "مدینہ مکہ ٹرین میں کتنا سامان لے جا سکتے ہیں؟",
-        "ku7uAPcUtbA": "نسک ایپ سے ریاض الجنہ میں داخلے کا طریقہ 2026",
-        "ddscNN5grP0": "حج کی قربانی شکرانہ کی ہے - وطن میں بھی قرب..",
-        "bsuKniu2_iE": "منی میں پوری نماز پڑھیں یا قصر",
-        "IepVWRp1zU4": "عرفات کی بہترین دعا",
-        "GkMgbFHGLiQ": "دورانِ حج راستوں پر چیزیں نہ پھینکیں",
-        "jKICNVLiOt4": "سفر حج کی مشقت کو برداشت کریں - حضور.....",
-        "qB47P9KFmQo": "حج کب فرض ہوا ؟",
-        "Bso_bAvRiAo": "حاجی کو دعا کی درخواست کرنا",
-        "cNRfC07lK8w": "خواتین محرم کے ساتھ جائیں",
-        "IdoTmopnFPY": "حاجی کی اللہ کے ہاں سفارش",
-        "iA4qEprrLxk": "حج اللہ کو راضی کرنے لیے ہے",
-        "37SE_73FYTg": "حج کی اقسام قرآن میں بیان ھوئی ہیں",
-        "yHB14b4JHq4": "دکھلاوے کا احرام",
-        "kMW7jx2RZYY": "مسجد عائشہ سے احرام باندھنا",
-        "ZSirassUF0M": "حج پر وقت کا صحیح استعمال",
-        "5rmeG7wgPTY": "مسجد قبا میں نفل",
-        "2hDZ5-apHqM": "مدینہ کی کسی چیز میں عیب نہ نکالیں",
-        "LnosbbJ0ZMI": "مسجدِ نبوی میں نماز تکبیرِ اُولیٰ سے پڑھیں",
-        "PaD3a1QuE1E": "جنت البقیع شاہی مہمان خانہ ہے",
-        "CRBheeTkLjo": "مدینہ منورہ میں فرشتے بھی ادب سے حاضر ہوتے ہیں",
-        "9mbpsH9n7dg": "مدینہ منورہ میں آنکھ اور زبان کی حفاظت",
-        "jZbF-xtglzY": "روضۂ پاک صلی اللہ علیہ وسلم پر حاضری کے آداب",
-        "y2LBjUMRKIo": "مدینہ منورہ سے واپس جاتے ہوئے ندامت",
-        "1tLY0NEf3es": "سید الشہداء حضرت حمزہ کی قبر پر حاضری"
-      };
+      var shortTitles = Object.fromEntries(window.videoLibrary["hajj-2026-mufti-ahmed-ali.html"][0].videos.map(item => [item.id, item.title]));
 
       function getShortTitle(videoId, number) {
         return shortTitles[videoId] || "Short reminder " + number;

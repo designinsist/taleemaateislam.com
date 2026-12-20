@@ -91,41 +91,11 @@
     </section>
   </main>
   <div id="site-footer"></div>
+  <script src="video-library.js"></script>
   <script>
     (function(){
       'use strict';
-      var videos=[
-        {id:'xfXF9zERRlQ',title:'Surah Al-Anbiya Verses 101–104 | Urdu Translation'},
-        {id:'oKxxeIjjM0I',title:'Surah Al-Anbiya Verses 95–100 | Urdu Translation'},
-        {id:'vA_5t8xEtBQ',title:'Surah Al-Anbiya Verses 93–94 | Urdu Translation'},
-        {id:'MekfWTYyeQo',title:'Surah Al-Anbiya Verses 89–92 | Urdu Translation'},
-        {id:'u6Aqz_h7eAo',title:'Surah Al-Anbiya Verses 85–88 | Urdu Translation'},
-        {id:'qDZ2bCs33ig',title:'Surah Al-Anbiya Verses 83–84 | Urdu Translation'},
-        {id:'uPgXKcjfnOY',title:'The Great Blessings Bestowed by Allah upon Prophet Dawud (AS) and Prophet Sulaiman (AS) | Surah Al-Anbiya Verses 79–82 | Urdu Translation'},
-        {id:'XJuhh0jC7k8',title:"Prophet Nuh's (AS) Supplication and Salvation | The Judgment of Prophet Dawud (AS) and Sulaiman (AS) | Surah Al-Anbiya Verses 76–78 | Urdu Translation"},
-        {id:'QDjMt_lf0Ts',title:'Surah Al-Anbiya Verses 71–75 | Urdu Translation'},
-        {id:'T1quXYBnjFo',title:'How Did Allah Save Prophet Ibrahim (AS) from the Fire? | Surah Al-Anbiya Verses 65–70 | Urdu Translation'},
-        {id:'A1hA1PMamp4',title:'Why Did Prophet Ibrahim (AS) Question the Largest Idol? | Surah Al-Anbiya Verses 59–64 | Urdu Translation'},
-        {id:'Tz7GGYt-RhM',title:'Why Did Prophet Ibrahim (AS) Question the Largest Idol? | Surah Al-Anbiya Verses 59–64 | Urdu Translation'},
-        {id:'FM2byc999JQ',title:'Why Did Prophet Ibrahim (AS) Break the Idols? | Surah Al-Anbiya Verses 54–58 | Urdu Translation'},
-        {id:'FMU3OKtgs9o',title:'What Did Prophet Ibrahim (AS) Ask His People? | Surah Al-Anbiya Verses 51–53 | Urdu Translation'},
-        {id:'U_ZbSYxlDr8',title:'Surah Al-Anbiya Verses 36–40 | Urdu Translation'},
-        {id:'bf6UixChnH8',title:"Signs of Allah's Power | Surah Al-Anbiya Verses 31–35 | Urdu Translation"},
-        {id:'_uH9y_sJA7M',title:'Every Living Thing From Water | Surah Al-Anbiya Verses 28–30 | Urdu Translation'},
-        {id:'mF3NmR11SqI',title:'The Call of All Prophets to Monotheism | Surah Al-Anbiya Verses 24–27 | Urdu Translation'},
-        {id:'1R6yIQ56_eQ',title:'Why Is There No Other God But Allah? | Surah Al-Anbiya Verses 19–23 | Urdu Translation'},
-        {id:'AmJzuyening',title:'Truth Eradicates Falsehood | Surah Al-Anbiya Verses 11–18 | Urdu Translation'},
-        {id:'JN_e2Yw1UOs',title:'The Prophets Were Also Human | Surah Al-Anbiya Verses 5–10 | Urdu Translation'},
-        {id:'RyYEYAXA6d8',title:'The Day of Account Is Near, Yet People Remain Heedless | Surah Al-Anbiya Verses 1–4 | Urdu Translation'},
-        {id:'7dyUv8f2z-A',title:'Demanding a Special Miracle and the Quran\'s Answer | Surah Taha Verses 133–135 | Urdu Translation'},
-        {id:'u6tqjZXRWGQ',title:'Surah Taha Verses 131–132 | Urdu Translation'},
-        {id:'iKZpDRH8HRM',title:'Lessons from Earlier Nations, Patience and Tasbeeh | Surah Taha Verses 128–130 | Urdu Translation'},
-        {id:'Mi52fD2RD7I',title:'Surah Taha Verses 124–127 | Urdu Translation'},
-        {id:'F4finWPUNpE',title:'Surah Taha Verses 120–123 | Urdu Translation'},
-        {id:'F4Lg0CjSTH8',title:'The Rebellion of Iblis | Surah Taha Verses 116–119 | Urdu Translation'},
-        {id:'-AqJnQZedSA',title:'Good Deeds Without Faith? | Urdu Translation of Surah Taha Verses 112–115'},
-        {id:'y1gO6OxTTs4',title:'Translation of Surah Taha, Verses 105–112'}
-      ];
+      var videos = window.videoLibrary["quran-urdu-translation.html"][0].videos;
       var grid=document.getElementById('translationVideoGrid');
       if(!grid)return;
       videos.forEach(function(video,index){
@@ -133,7 +103,8 @@
         var button=document.createElement('button');button.className='video-button';button.type='button';button.setAttribute('aria-label','Play '+video.title);
         button.innerHTML='<img src="https://i.ytimg.com/vi/'+encodeURIComponent(video.id)+'/hqdefault.jpg" alt="'+video.title.replace(/"/g,'&quot;')+'" loading="lazy"><span class="play-icon" aria-hidden="true">▶</span>';
         button.addEventListener('click',function(){var frame=document.createElement('iframe');frame.className='video-frame';frame.title=video.title;frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';frame.allowFullscreen=true;frame.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(video.id)+'?autoplay=1&rel=0&modestbranding=1';button.replaceWith(frame)});
-        var copy=document.createElement('div');copy.className='video-copy';copy.innerHTML='<span class="video-number">Video '+(index+1)+' of '+videos.length+'</span><h2>'+video.title+'</h2>';
+        var copy=document.createElement('div');copy.className='video-copy';copy.innerHTML='<span class="video-number">Video '+(index+1)+' of '+videos.length+'</span><h2></h2>';
+        copy.querySelector('h2').textContent = video.title;
         card.appendChild(button);card.appendChild(copy);grid.appendChild(card);
       });
     })();

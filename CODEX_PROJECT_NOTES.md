@@ -25,9 +25,9 @@ Common steps:
    - `git stash push -m codex-ds .DS_Store`
    - `git rebase origin/main`
    - pop the stashes back.
-4. Fetch playlists with `yt-dlp --flat-playlist --no-warnings --print '%(id)s|||%(title)s'`.
-5. Compare playlist IDs to local page arrays.
-6. Patch missing/stale IDs and update counts, latest thumbnails, and sitemap dates.
+4. Use Python 3.10+ with yt-dlp installed. Run `python3 scripts/sync.py` to preview all playlists, then add `--apply` to write. Use `--render --apply` to refresh metadata offline.
+5. Review partial listing warnings and retain unverified older entries. Review Latest Updates wording and new categories before manual pushes.
+6. The scheduled workflow runs at 06:15 Karachi time. For optional audio import, set GitHub Actions variable DRIVE_AUDIO_FOLDER_ID to a dedicated public folder and secret DRIVE_API_KEY to a Google Drive API key. Use filenames like Ayah (Al-Mu'minun) 60-64.MP3. Only consecutive ranges for the current Surah are imported.
 7. Preserve and commit valid daily audio rows added by the user in `dars-e-quran.html`.
 8. Validate.
 9. Commit with a dated message.
@@ -62,12 +62,8 @@ Known unavailable video:
 - Video/shorts pages should show newest first.
 - Update `og:image` and `twitter:image` to the newest video thumbnail when a page changes.
 - `finality-of-prophethood.html` shows all videos immediately, newest first.
-- `daily-shorts.js` stores Yaqeen IDs in chronological order; the page logic reverses them for display.
-- `yaqeen-ka-safar-shorts.html` stores objects newest first.
-- `jummah-khutbah.html` stores the `shorts` ID array newest first and has a `shortTitles` map.
-- `dars-e-quran-videos.html` stores Dars playlist objects newest first.
-- `quran-urdu-translation.html` stores translation video objects newest first.
-- Update `latest-updates.html` counts when Yaqeen, Dars, Jummah, or Finality counts change.
+- Edit `video-library.js` as the single video source. Keep its JSON payload newest first. The homepage derives its rotation from Yaqeen. Mark one Dars group Current.
+- Keep data-update-id stable when editing cards. Set data-notify="false" for silent maintenance. Run `node --test scripts/notifications.test.mjs` to check grouping and history safeguards.
 - Update `sitemap.xml` `lastmod` for changed public pages and usually `/` and `latest-updates.html`.
 
 ## Validation Commands
