@@ -425,7 +425,7 @@
           <p class="video-desc">Watch Surah-based Quran tafseer videos by Mufti Shahid Mushtaq. This page keeps the YouTube playlists organized for quick study, revision, and sharing.</p>
           <div class="hero-actions">
             <a class="hero-btn primary" href="#surah-muminun">Watch Surah Al-Mu'minun</a>
-            <a class="hero-btn" href="dars-e-quran.html">Open Audio Library</a>
+            <a class="hero-btn" href="dars-e-quran.html#study">My Quran Library</a>
           </div>
         </div>
         <figure class="hero-card">
@@ -487,6 +487,7 @@
 
   <div id="site-footer"></div>
   <script src="video-library.js"></script>
+  <script src="study-history.js"></script>
 
   <script>
     const DARS_PLAYLISTS = window.videoLibrary["dars-e-quran-videos.html"];
@@ -511,6 +512,7 @@
       }
 
       function openVideo(videoId, title) {
+        window.recordLesson?.('video-' + videoId);
         frame.src = 'https://www.youtube.com/embed/' + encodeURIComponent(videoId) + '?autoplay=1&rel=0';
         modalTitle.textContent = title;
         modal.classList.add('open');

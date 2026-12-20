@@ -83,7 +83,7 @@
     <section class="related-section" aria-labelledby="related-title">
       <div class="container"><div class="section-head"><span class="section-label">Continue Learning</span><h2 class="section-title" id="related-title">Related Quran Resources</h2></div>
         <div class="related-grid">
-          <a class="related-card" href="dars-e-quran.html"><strong>Dars-e-Quran Audio</strong><span>Ayah-by-ayah Quran explanation and daily lessons.</span></a>
+          <a class="related-card" href="dars-e-quran.html#study"><strong>My Quran Library</strong><span>Audio, videos, bookmarks and study history.</span></a>
           <a class="related-card" href="dars-e-quran-videos.html"><strong>Dars-e-Quran Videos</strong><span>Surah-based Quran tafseer video playlists.</span></a>
           <a class="related-card" href="quranic-stories.html"><strong>Quranic Stories</strong><span>Lessons from the lives and events narrated in the Quran.</span></a>
         </div>
@@ -92,6 +92,7 @@
   </main>
   <div id="site-footer"></div>
   <script src="video-library.js"></script>
+  <script src="study-history.js"></script>
   <script>
     (function(){
       'use strict';
@@ -100,6 +101,9 @@
       if(!grid)return;
       videos.forEach(function(video,index){
         var card=document.createElement('article');card.className='video-card';
+        card.addEventListener('click', function(event) {
+          if (event.target.closest('button')) window.recordLesson?.('translation-' + video.id);
+        }, true);
         var button=document.createElement('button');button.className='video-button';button.type='button';button.setAttribute('aria-label','Play '+video.title);
         button.innerHTML='<img src="https://i.ytimg.com/vi/'+encodeURIComponent(video.id)+'/hqdefault.jpg" alt="'+video.title.replace(/"/g,'&quot;')+'" loading="lazy"><span class="play-icon" aria-hidden="true">▶</span>';
         button.addEventListener('click',function(){var frame=document.createElement('iframe');frame.className='video-frame';frame.title=video.title;frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';frame.allowFullscreen=true;frame.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(video.id)+'?autoplay=1&rel=0&modestbranding=1';button.replaceWith(frame)});

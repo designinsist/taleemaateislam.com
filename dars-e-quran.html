@@ -61,6 +61,7 @@
   <link rel="shortcut icon" href="/images/favicon.ico">
 
   <link rel="stylesheet" href="shared.css" />
+  <link rel="stylesheet" href="study.css">
   <style>
     /* ═══ MASTER VARIABLES & INHERITED STYLES ═══ */
     :root {
@@ -746,8 +747,36 @@
       </div>
     </header>
 
-    <section class="content-section">
+    <section id="study" class="container" hidden aria-label="Quran study library">
+      <div class="study-head">
+        <h2>My Quran Library</h2>
+        <a href="#audio-list">Classic audio list</a>
+      </div>
+      <p id="study-storage">Your saved lessons and progress stay in this browser.</p>
+      <div id="study-resume"></div>
+      <div class="study-tools">
+        <select id="study-surah" aria-label="Choose Surah"><option value="">All Surahs</option></select>
+        <input type="search" id="study-query" aria-label="Search lessons" placeholder="Search by Surah, ayah or topic" dir="auto">
+      </div>
+      <div class="study-tools">
+        <select id="study-format" aria-label="Lesson format">
+          <option value="">All formats</option><option>Audio</option><option>Video</option><option>Urdu Translation</option>
+        </select>
+        <select id="study-view" aria-label="My lessons">
+          <option>All lessons</option><option>Bookmarks</option><option>History</option><option>Completed</option><option>Unfinished</option>
+        </select>
+        <button id="study-reset">Reset filters</button>
+      </div>
+      <label id="study-count" for="study-progress"></label>
+      <progress id="study-progress"></progress>
+      <div id="study-player" hidden></div>
+      <div id="study-message" role="status"></div>
+      <div id="study-results"></div>
+      <button id="study-more">Show more lessons</button>
+    </section>
+    <section class="content-section" id="audio-list">
       <div class="container">
+        <a href="#study" id="study-back" hidden>Open My Quran Library</a>
         <div class="instruction-box" lang="ur" dir="rtl">
           <h3>درسِ قرآن سننے کا طریقہ:</h3>
           <ol class="instruction-list">
@@ -5739,6 +5768,7 @@
 
       const container = button.parentElement;
       const fileId = container.getAttribute('data-id');
+      window.recordLesson?.('audio-' + fileId);
 
       // Show animated loading skeleton immediately
       container.innerHTML = '<div class="player-loading"><div class="player-loading-dot"></div><div class="player-loading-dot"></div><div class="player-loading-dot"></div><span>Loading audio…</span></div>';
@@ -5771,6 +5801,9 @@
     }
 
   </script>
+  <script src="video-library.js"></script>
+  <script src="study-history.js"></script>
+  <script src="study.js"></script>
   <script src="components.js"></script>
 </body>
 
