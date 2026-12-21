@@ -1001,6 +1001,10 @@ window.videoLibrary = {
       "playlistId": "PLdujDev9jtVZm37FyiWT_bX7Pt24b7gam",
       "videos": [
         {
+          "id": "Nji0CqHODeE",
+          "title": "1 The Two Titles of Hazrat Abu Bakr (RA): Siddiq and Atiq"
+        },
+        {
           "id": "z9Gv6TyrnUw",
           "title": "What Are the Rights and Duties of Husband and Wife? | Islamic Rules for Married Life"
         },
@@ -1408,6 +1412,13 @@ window.videoLibrary = {
       "name": "Yaqeen Ka Safar",
       "playlistId": "PLdujDev9jtVYtRi2Ef_X85JaqfhMPT0Ai",
       "videos": [
+        {
+          "id": "kwczKSp9eoU",
+          "title": "7 Become a Man of Action",
+          "categories": [
+            "faith"
+          ]
+        },
         {
           "id": "Z4p8qX9A61g",
           "title": "A Saying of Shah Abu Saeed Abul Khair",
@@ -2404,6 +2415,10 @@ window.videoLibrary = {
       "status": "Current",
       "playlistId": "PLCEeq50AaFxI",
       "videos": [
+        {
+          "id": "qCCnyd8V5HQ",
+          "title": "قرآن حق لے کر آیا، پھر لوگ کیوں انکار کرتے ہیں؟ | سورۃ المؤمنون 62 تا 70"
+        },
         {
           "id": "hyAh2u3z4pM",
           "title": "Is an Abundance of Wealth and Children a Sign of Allah's Pleasure? | Surah Al-Mu'minun 52-59"
