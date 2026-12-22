@@ -1001,6 +1001,14 @@ window.videoLibrary = {
       "playlistId": "PLdujDev9jtVZm37FyiWT_bX7Pt24b7gam",
       "videos": [
         {
+          "id": "9n5SLI3_03E",
+          "title": "How did four generations of Hazrat Abu Bakr Siddiq (RA) become Companions? | A unique historical ..."
+        },
+        {
+          "id": "JER40CKU7hw",
+          "title": "11 The Story of Hazrat Abu Bakr's (RA) Love for the Prophet (PBUH)"
+        },
+        {
           "id": "Nji0CqHODeE",
           "title": "1 The Two Titles of Hazrat Abu Bakr (RA): Siddiq and Atiq"
         },

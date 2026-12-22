@@ -17,7 +17,7 @@ PREFIX = 'window.videoLibrary = '
 DARS = 'dars-e-quran-videos.html'
 YAQEEN = 'yaqeen-ka-safar-shorts.html'
 UPDATES = 'latest-updates.html'
-KNOWN_HIDDEN = {'YK_wMxPgnng', '4rzWIJM1RW0', '_OZEZkA-biU'}
+KNOWN_HIDDEN = {'YK_wMxPgnng', '4rzWIJM1RW0', '_OZEZkA-biU', '7D6MPAfIZe4'}
 
 
 def fetch(group):

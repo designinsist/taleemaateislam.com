@@ -56,6 +56,7 @@ Known unavailable video:
 - `YK_wMxPgnng` in Maryam playlist is unavailable/deleted; exclude it from comparison and do not re-add it.
 - `4rzWIJM1RW0` in the Quran Urdu Translation playlist has no public title and is unavailable; exclude it from comparison and do not add it unless it becomes publicly playable.
 - `_OZEZkA-biU` in the Taha playlist is a private video; exclude it from comparison and do not add it unless it becomes public.
+- `7D6MPAfIZe4` in the Al-Mu'minun playlist is a private video with no title; this caused the Dec 21 2026 scheduled sync.yml run to fail (`ValueError: Missing title in Surah Al-Mu'minun`). Excluded in `scripts/sync.py`'s `KNOWN_HIDDEN` set; do not re-add it unless it becomes public.
 
 ## Page Conventions
 
