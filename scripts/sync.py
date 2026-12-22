@@ -7,6 +7,7 @@ import drive_audio
 import re
 import subprocess
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
@@ -18,9 +19,10 @@ DARS = 'dars-e-quran-videos.html'
 YAQEEN = 'yaqeen-ka-safar-shorts.html'
 UPDATES = 'latest-updates.html'
 KNOWN_HIDDEN = {'YK_wMxPgnng', '4rzWIJM1RW0', '_OZEZkA-biU', '7D6MPAfIZe4'}
+FETCH_ATTEMPTS = 3
 
 
-def fetch(group):
+def fetch_once(group):
     result = subprocess.run([
         sys.executable, '-m', 'yt_dlp', '--ignore-config', '--flat-playlist',
         '--abort-on-error', '-J', 'https://www.youtube.com/playlist?list=' + group['playlistId']
@@ -40,6 +42,19 @@ def fetch(group):
             raise ValueError('Missing title in ' + group['name'])
         videos.append(dict(id=entry['id'], title=title))
     return videos, (data.get('playlist_count') or 0) > len(entries)
+
+
+def fetch(group):
+    # Large playlists occasionally hit transient YouTube pagination hiccups;
+    # retry a few times before giving up (a real "Missing title" data issue
+    # will fail every attempt and still surface).
+    for attempt in range(FETCH_ATTEMPTS):
+        try:
+            return fetch_once(group)
+        except (subprocess.SubprocessError, json.JSONDecodeError, ValueError):
+            if attempt == FETCH_ATTEMPTS - 1:
+                raise
+            time.sleep(2 * (attempt + 1))
 
 
 def validate(videos):
