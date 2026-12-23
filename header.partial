@@ -74,6 +74,7 @@
           <li><a href="dars-e-quran-videos.html" role="menuitem">Dars-e-Quran Videos</a></li>
           <li><a href="quran-urdu-translation.html" role="menuitem">Quran Urdu Translation</a></li>
           <li><a href="jummah-khutbah.html" role="menuitem">Jummah Khutbah</a></li>
+          <li><a href="yaqeen-ka-safar-shorts.html" role="menuitem">Yaqeen Ka Safar Shorts</a></li>
           <li><a href="islamic-knowledge.html" role="menuitem">Islamic Knowledge</a></li>
           <li><a href="quranic-stories.html" role="menuitem">Quranic Stories</a></li>
         </ul>
@@ -105,7 +106,6 @@
           <li><a href="qasas-ul-anbiya.html" role="menuitem">Prophets</a></li>
           <li><a href="al-salihin.html" role="menuitem">Al-Salihin</a></li>
           <li><a href="finality-of-prophethood.html" role="menuitem">Finality of Prophethood</a></li>
-          <li><a href="yaqeen-ka-safar-shorts.html" role="menuitem">Yaqeen Ka Safar Shorts</a></li>
           <li><a href="latest-updates.html" role="menuitem">Latest Updates</a></li>
           <li><a href="mobile-app.html" role="menuitem">Get the App</a></li>
         </ul>
@@ -135,6 +135,7 @@
       <a href="dars-e-quran-videos.html" class="drawer-link drawer-sub" data-page="quran-section">Dars-e-Quran Videos</a>
       <a href="quran-urdu-translation.html" class="drawer-link drawer-sub" data-page="quran-section">Quran Urdu Translation</a>
       <a href="jummah-khutbah.html" class="drawer-link drawer-sub" data-page="quran-section">Jummah Khutbah</a>
+      <a href="yaqeen-ka-safar-shorts.html" class="drawer-link drawer-sub" data-page="quran-section">Yaqeen Ka Safar Shorts</a>
       <a href="islamic-knowledge.html" class="drawer-link drawer-sub" data-page="quran-section">Islamic Knowledge</a>
       <a href="quranic-stories.html" class="drawer-link drawer-sub" data-page="quran-section">Quranic Stories</a>
       <a href="syed-ul-bashar.html" class="drawer-link" data-page="syed-ul-bashar.html">Seerah</a>
@@ -148,7 +149,6 @@
       <a href="qasas-ul-anbiya.html" class="drawer-link drawer-sub" data-page="more-section">Prophets</a>
       <a href="al-salihin.html" class="drawer-link drawer-sub" data-page="more-section">Al-Salihin</a>
       <a href="finality-of-prophethood.html" class="drawer-link drawer-sub" data-page="more-section">Finality of Prophethood</a>
-      <a href="yaqeen-ka-safar-shorts.html" class="drawer-link drawer-sub" data-page="more-section">Yaqeen Ka Safar Shorts</a>
       <a href="latest-updates.html" class="drawer-link drawer-sub" data-page="more-section">Latest Updates</a>
       <a href="mobile-app.html" class="drawer-link drawer-sub" data-page="more-section">Get the App</a>
     </div>

@@ -54,7 +54,7 @@ var SITE_SEARCH_INDEX = [
     ''                            : 'index.html',   // root path
     'latest-updates.html'         : 'more-section',
     'finality-of-prophethood.html': 'more-section',
-    'yaqeen-ka-safar-shorts.html' : 'connect-with-allah.html',
+    'yaqeen-ka-safar-shorts.html' : 'quran-section',
     'dars-e-quran.html'           : 'quran-section',
     'dars-e-quran-videos.html'    : 'quran-section',
     'quran-urdu-translation.html' : 'quran-section',
@@ -75,7 +75,7 @@ var SITE_SEARCH_INDEX = [
   const BREADCRUMB_MAP = {
     'latest-updates.html': ['Latest Updates'],
     'finality-of-prophethood.html': ['More', 'Finality of Prophethood'],
-    'yaqeen-ka-safar-shorts.html': ['Connect with Allah', 'Yaqeen Ka Safar Shorts'],
+    'yaqeen-ka-safar-shorts.html': ['Quran & Dars', 'Yaqeen Ka Safar Shorts'],
     'dars-e-quran.html': ['Quran & Dars', 'Dars-e-Quran'],
     'dars-e-quran-videos.html': ['Quran & Dars', 'Dars-e-Quran Videos'],
     'quran-urdu-translation.html': ['Quran & Dars', 'Quran Urdu Translation'],
@@ -157,12 +157,12 @@ var SITE_SEARCH_INDEX = [
     links.forEach(function (link) {
       if (link.getAttribute('data-page') === activeKey) {
         link.classList.add('active');
-        link.setAttribute('aria-current', 'page');
+        if (link.matches('a')) link.setAttribute('aria-current', 'page');
       }
     });
 
-    var drawerLinks = document.querySelectorAll('.nav-drawer .drawer-link');
-    drawerLinks.forEach(function (link) {
+    var pageLinks = document.querySelectorAll('.nav-menu .dropdown a, .nav-drawer a.drawer-link');
+    pageLinks.forEach(function (link) {
       var hrefPage = (link.getAttribute('href') || '').split('/').pop();
       if (hrefPage === page || (page === '' && hrefPage === 'index.html')) {
         link.classList.add('active');

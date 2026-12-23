@@ -142,6 +142,7 @@ main { flex: 1; }
 .nav-item:hover .dropdown, .nav-item:focus-within .dropdown, .nav-item.is-open .dropdown { opacity: 1; visibility: visible; transform: translateY(0); }
 .dropdown a { display: block; padding: 12px 20px; font-size: 0.82rem; font-weight: 600; color: rgba(255,255,255,0.75); border-bottom: 1px solid rgba(255,255,255,0.05); white-space: nowrap; transition: background var(--transition), color var(--transition), transform var(--transition); }
 .dropdown a:last-child { border-bottom: none; }
+.dropdown a.active { color: var(--gold-light); background: rgba(201,150,58,0.12); }
 .dropdown a:hover { background: rgba(201,150,58,0.12); color: var(--gold-light); transform: translateX(4px); }
 
 /* Video page discovery helpers */
