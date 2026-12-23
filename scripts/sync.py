@@ -50,11 +50,13 @@ def fetch(group):
     # will fail every attempt and still surface).
     for attempt in range(FETCH_ATTEMPTS):
         try:
-            return fetch_once(group)
+            videos, partial = fetch_once(group)
+            if not partial or attempt == FETCH_ATTEMPTS - 1:
+                return videos, partial
         except (subprocess.SubprocessError, json.JSONDecodeError, ValueError):
             if attempt == FETCH_ATTEMPTS - 1:
                 raise
-            time.sleep(2 * (attempt + 1))
+        time.sleep(2 * (attempt + 1))
 
 
 def validate(videos):
@@ -76,6 +78,15 @@ def refresh(group):
         if len(missing) > max(1, len(old) // 10) or fetch(group) != (fresh, False):
             raise ValueError('Review unexpected removals in ' + group['name'])
     return [old.get(v['id'], v) for v in fresh]
+
+
+def historical_ids(old, videos):
+    # These playlists are newest first. A recovered page follows known videos.
+    known = {v['id'] for v in old}
+    first = next((i for i, v in enumerate(videos) if v['id'] in known), None)
+    if first is None:
+        raise ValueError('No overlap with previous playlist. Review before publishing.')
+    return {v['id'] for v in videos[first:] if v['id'] not in known}
 
 
 def card(group, page, video, date, removed=False):
@@ -131,6 +142,7 @@ def main():
     changes = set()
     updates = Path(UPDATES).read_text()
     cards = []
+    seen = {v['id'] for _, g in pairs for v in g['videos']}
     for _, group in pairs:
         validate(group['videos'])
     if not args.render:
@@ -141,6 +153,9 @@ def main():
             if old == videos:
                 continue
             changes.add(page)
+            restored = historical_ids(old, videos)
+            if restored:
+                print(group['name'], 'restored silently:', len(restored))
             if page == YAQEEN:
                 changes.add('')
             for items, other, removed in [(videos, old, False), (old, videos, True)]:
@@ -152,6 +167,10 @@ def main():
                         video['categories'] = ['faith']
                     if not removed and page == 'finality-of-prophethood.html':
                         video['categories'] = ['urdu' if re.search(r'[\u0600-\u06ff]', video['title']) else 'english']
+                    if not removed:
+                        if video['id'] in restored or video['id'] in seen or video['id'] in updates:
+                            continue
+                        seen.add(video['id'])
                     notice = card(group, page, video, date, removed)
                     if notice.split(' data-notify')[0] not in updates:
                         cards.append(notice)

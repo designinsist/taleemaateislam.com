@@ -1421,6 +1421,13 @@ window.videoLibrary = {
       "playlistId": "PLdujDev9jtVYtRi2Ef_X85JaqfhMPT0Ai",
       "videos": [
         {
+          "id": "vMNhEjWF-fU",
+          "title": "Every Breath Is a Mercy From Allah | The Fragility of Man & The Power of Repentance #shorts",
+          "categories": [
+            "faith"
+          ]
+        },
+        {
           "id": "kwczKSp9eoU",
           "title": "7 Become a Man of Action",
           "categories": [
@@ -2423,6 +2430,10 @@ window.videoLibrary = {
       "status": "Current",
       "playlistId": "PLCEeq50AaFxI",
       "videos": [
+        {
+          "id": "1-giVm8V-Jc",
+          "title": "Who is the Real Owner of the Universe? | Arguments for Tawheed and the Hereafter | Surah Al-Mu'mi..."
+        },
         {
           "id": "qCCnyd8V5HQ",
           "title": "قرآن حق لے کر آیا، پھر لوگ کیوں انکار کرتے ہیں؟ | سورۃ المؤمنون 62 تا 70"
