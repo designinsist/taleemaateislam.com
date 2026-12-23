@@ -403,6 +403,138 @@ window.videoLibrary = {
         {
           "id": "oDbftTs_MLU",
           "title": "حج کے دنوں میں عورت کو حیض آنا"
+        },
+        {
+          "id": "Uf6b38vEfPg",
+          "title": "عورتوں کا طواف زیارت | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "kGREAD1sCLA",
+          "title": "طوافِ زیارت بارہ ذی الحجہ کو مغرب سے پہلے ہے۔ | Hajj 2026 Q&A  Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "5bHfm8AKZF0",
+          "title": "طواف میں وضو ضروری ہے. | Hajj 2026 Q&A  Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "zh_x36hqzBY",
+          "title": "پاکستان سے سیدھا مکہ جانے والے احرام کہاں سے باندھیں؟ | Hajj 2026 Q&A  Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "GWPhFboLdBk",
+          "title": "احرام میں پاؤں ڈھانپنا | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "0wFjqW1hU5M",
+          "title": "احرام میں سر اور چہرہ ڈھانپنا | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "4QtlMr2kin0",
+          "title": "احرام میں غسل کرنا | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "I8O9hInFzIs",
+          "title": "احرام کی چادریں بدل سکتے ھیں | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "hlQJ2ehybCw",
+          "title": "احرام میں تولیہ استعمال کرنا | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "0P0vBgv4Fes",
+          "title": "احرام میں خوشبو والا ٹشو استعمال نہ کریں. | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "j0ia5Xl7vPM",
+          "title": "مسجد عائشہ سے احرام باندھنا | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "GKerUj-yXds",
+          "title": "حج کا فاسد ھونا | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "7UHT-RC_388",
+          "title": "طائف میقات سے باھر ھے | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "uGaCFt6crUo",
+          "title": "میقات اور حدود حرم | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "h34Pj3a65Vo",
+          "title": "سعی سے قبل نواں استلام | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "IL9e0Q_2xHQ",
+          "title": "استقبال اور استلام میں فرق | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "MSZBVJajK00",
+          "title": "حج کی تیسری قسم - حج قِرآن | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "cKfz5aSk8VE",
+          "title": "عمرے کا طریقہ | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "Oy0fAezLr0o",
+          "title": "حج کی دوسری قسم - حج تمتع | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "GPNZvoovQ7Q",
+          "title": "حج کی پہلی قسم - حج افراد | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "NrJyJ_yv7Gk",
+          "title": "طوافِ وداع | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "nOdUsI5_IIw",
+          "title": "تیرہ ذی الحج کی رمی کر سکتے ھیں - ضروری نہیں | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "CCP0i3BLjWE",
+          "title": "جمرات پر دعا کا طریقہ | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "vmQ9gnDOjTc",
+          "title": "گیارہ بارہ ذی الحج کی رمی | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "O_x3L6EjCkQ",
+          "title": "طواف زیارت اور حج کی سعی | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "0ue7VMfwslQ",
+          "title": "دس ذی الحجہ رمی  قربانی اور احرام کھولنا | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "UZ3ORndZDjM",
+          "title": "مزدلفہ - نو اوردس ذی الحجہ کی رات | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "6e_C2UgQPpw",
+          "title": "نو ذی الحج عرفات کا دن | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "GkCTdG8p_zg",
+          "title": "خحج کے پانچ دن | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "XtFs238ST3E",
+          "title": "خواتین کا احرام | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "16VGf5BB9b8",
+          "title": "احرام کا طریقہ | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "KSCCJjJAxh8",
+          "title": "حج کے فرائض اور واجبات | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
+        },
+        {
+          "id": "suqam8mwHRI",
+          "title": "حج کس پر فرض ہے؟ | Hajj 2026 Q&A | Mufti Muhammad Tahir Masood #shorts"
         }
       ]
     }
@@ -1411,6 +1543,706 @@ window.videoLibrary = {
         {
           "id": "kM8Z34tzJbQ",
           "title": "Allah Almighty's Authoritative Declaration on the Prohibition of Riba"
+        },
+        {
+          "id": "9wn2Zpq-asI",
+          "title": "4 Declaration of War Against Those Who Engage in Interest-Based Transactions"
+        },
+        {
+          "id": "AjvgxZvVTsg",
+          "title": "3 Types of Trade Riba"
+        },
+        {
+          "id": "_VnwURhBC8E",
+          "title": "How to Avoid Riba in Business? | The Prophet ﷺ Provided the Solution #shorts"
+        },
+        {
+          "id": "GoaktBQCC1M",
+          "title": "Why Is Charging Extra on a Loan Considered Interest? | Interest on Money #shorts"
+        },
+        {
+          "id": "C0M7GH07-Zk",
+          "title": "Why is Interest (Riba) Forbidden? Strict Warnings from the Quran and Hadith | Friday Sermon"
+        },
+        {
+          "id": "591EoczBByw",
+          "title": "13 The Prophet ﷺ Used to Rest Early After Isha"
+        },
+        {
+          "id": "8dyklaktRtU",
+          "title": "The Virtue of Performing Six Rak'ahs After Maghrib"
+        },
+        {
+          "id": "6f1c-pUQi9Y",
+          "title": "11 The Prophet's ﷺ Warning Against Missing the Asr Prayer"
+        },
+        {
+          "id": "W0MpNpNsMSg",
+          "title": "The Warning for Abandoning the Sunnah Prayers of Dhuhr"
+        },
+        {
+          "id": "dMrXXkPrNOA",
+          "title": "9 The Prophet's (PBUH) Manner of Greeting Upon Entering His Home"
+        },
+        {
+          "id": "RKWYhPJMnAI",
+          "title": "8 How the Prophet ﷺ Lived Like an Ordinary Person at Home"
+        },
+        {
+          "id": "VAu9AI9lgmg",
+          "title": "The Importance of the Two Sunnahs of Fajr"
+        },
+        {
+          "id": "AkDrh1x6MI8",
+          "title": "5 Recitations by the Prophet ﷺ in Fajr Sunnah Prayers"
+        },
+        {
+          "id": "ndQQlJDfpqc",
+          "title": "4 The Prophet’s ﷺ Fajr Sunnah Prayers"
+        },
+        {
+          "id": "_Ba_9jTJV8o",
+          "title": "3 Virtues of Tahajjud"
+        },
+        {
+          "id": "2PyWdJ2J_50",
+          "title": "2 The Prophet’s Tahajjud Prayer"
+        },
+        {
+          "id": "a51y3jgqMnU",
+          "title": "1 The Prophet's Nightly Routine"
+        },
+        {
+          "id": "q8KlyC7HT9g",
+          "title": "Daily Routine of the Prophet ﷺ | How did the Holy Prophet ﷺ spend his day? | Friday Sermon"
+        },
+        {
+          "id": "UrEsAExLNq0",
+          "title": "6 No deed is accepted without faith in the Finality of Prophethood"
+        },
+        {
+          "id": "GXj40XSMZik",
+          "title": "5 The Prophet ﷺ has declared that the chain of prophethood has ended"
+        },
+        {
+          "id": "GUOr_UTyMhY",
+          "title": "4 The Perfection of God's Blessing upon the Prophet Muhammad (PBUH)"
+        },
+        {
+          "id": "EvGbLyoUKz4",
+          "title": "The Quran's Declaration: The Holy Prophet ﷺ is the Seal of the Prophets | Al-Ahzab 33:40 #shorts"
+        },
+        {
+          "id": "tStcm61AU9A",
+          "title": "Prophetic Sayings Regarding 2 False Prophets"
+        },
+        {
+          "id": "OIStl2o0xn8",
+          "title": "1 Faith in the Finality of Prophethood of the Prophet (PBUH)"
+        },
+        {
+          "id": "QQFOzXmFZrs",
+          "title": "The Concept of Khatm-e-Nabuwwat (Finality of Prophethood) | Friday Sermon | The Holy Prophet (PBU..."
+        },
+        {
+          "id": "F4H6Jv4VBxs",
+          "title": "The Last Person to Enter Paradise"
+        },
+        {
+          "id": "yqlvHXM49gc",
+          "title": "5 Importance of Miswak"
+        },
+        {
+          "id": "_gbZrn12M94",
+          "title": "4 The Grand Intercession of the Prophet Muhammad (PBUH)"
+        },
+        {
+          "id": "0UU4p_t80-o",
+          "title": "3 Prayer of the Prophet (PBUH) for his Ummah"
+        },
+        {
+          "id": "WSxa1Y0_MyE",
+          "title": "Prophet Muhammad's (PBUH) Dua for Hazrat Aisha (RA) | Friday Sermon #shorts"
+        },
+        {
+          "id": "gmolkT4LGGI",
+          "title": "1 The Compassion of the Prophet Muhammad (PBUH)"
+        },
+        {
+          "id": "AePx0lSFLTk",
+          "title": "خطبہ جمعہ | حضور ﷺ کی امت سے محبت | سورہ توبہ آیت 128"
+        },
+        {
+          "id": "HZ6ptQodHDs",
+          "title": "9 Things We Received Through the Blessings of the Prophet (PBUH)"
+        },
+        {
+          "id": "JtsMQjyL4rI",
+          "title": "8 The Conversion of Salman the Persian"
+        },
+        {
+          "id": "H1luB6gvxho",
+          "title": "7 Faith in the Holy Prophet (PBUH) is the Guarantee of Success"
+        },
+        {
+          "id": "T_ns8qdyXPE",
+          "title": "6 The Ummah of the Prophet (PBUH) is the Best of Nations"
+        },
+        {
+          "id": "bytwpoS9tBg",
+          "title": "The Advent of the Prophet ﷺ | The Greatest Favor of Allah #shorts"
+        },
+        {
+          "id": "Yeyr7LEb3g4",
+          "title": "4 The Supplication of Prophet Ibrahim (AS) for the Advent of the Holy Prophet (PBUH)"
+        },
+        {
+          "id": "CuTn--riLwU",
+          "title": "3 Jews had settled in Medina to believe in the Last Prophet"
+        },
+        {
+          "id": "WiyBwFAqmgk",
+          "title": "2 The People of the Book recognized the Prophet (PBUH)"
+        },
+        {
+          "id": "YXA3f7xONYk",
+          "title": "عالمِ ارواح میں انبیاء کا حضور ﷺ کی رسالت کا اقرار #shorts"
+        },
+        {
+          "id": "r2Ms4jyrmZU",
+          "title": "خطبہ جمعہ | حضور پاک صلی اللہ علیہ وسلم کی شان"
+        },
+        {
+          "id": "UKKZkUF_m0U",
+          "title": "Obedience to Leadership Brings Unity | Friday Sermon: The Importance of Freedom #shorts"
+        },
+        {
+          "id": "o9FhwcuI4wg",
+          "title": "Faith is at the top of the 3 principles given by Quaid-e-Azam"
+        },
+        {
+          "id": "kBUknbl_OgM",
+          "title": "7 Quaid-e-Azam's Decree that Pakistan's Law will be in Accordance with the Quran"
+        },
+        {
+          "id": "I6-OK_EUDV4",
+          "title": "6 Quaid-e-Azam's Command: Islam is a Complete Code of Life"
+        },
+        {
+          "id": "zp8Z-xQsScI",
+          "title": "5 Loving Your Homeland Is the Sunnah of the Prophet (PBUH)"
+        },
+        {
+          "id": "N-sLf6DLb-8",
+          "title": "4 Human Free Will in Accepting Faith"
+        },
+        {
+          "id": "AGcvy844oYs",
+          "title": "3 Freedom from Slavery is Pleasing to Allah"
+        },
+        {
+          "id": "TdpRgmKV52I",
+          "title": "1 The Advent of the Prophet (PBUH) is a Blessing from Allah"
+        },
+        {
+          "id": "55UfpGoKpnQ",
+          "title": "Friday Sermon: The Significance of Independence 14"
+        },
+        {
+          "id": "IQz3D2L2Ajw",
+          "title": "14 Warning Against Committing Sins in Seclusion"
+        },
+        {
+          "id": "hBxM5PfNabc",
+          "title": "13 The Importance of Huquq-ul-Ibad (Rights of People)"
+        },
+        {
+          "id": "WtPFX_Zoq40",
+          "title": "12 Caution Is Essential in Religious Matters"
+        },
+        {
+          "id": "wSlwCfjb4O4",
+          "title": "11 The Consequences of Hypocrisy"
+        },
+        {
+          "id": "boh4J48w9fY",
+          "title": "The Warning Against Disliking 10 Islamic Rulings"
+        },
+        {
+          "id": "o17E6SCXxCI",
+          "title": "9 Denying Hadith is opposition to the Messenger of Allah (PBUH)"
+        },
+        {
+          "id": "hWKYitTWgKc",
+          "title": "8 What is opposition to the Messenger of Allah (peace be upon him)?"
+        },
+        {
+          "id": "G97FFkuN688",
+          "title": "7 Believing in Fundamental Beliefs with the Heart"
+        },
+        {
+          "id": "_hYLR8NsoCM",
+          "title": "6 Hypocrisy is also disbelief"
+        },
+        {
+          "id": "vfrardxCEbc",
+          "title": "Denying the 5 Verses is a Major Sin"
+        },
+        {
+          "id": "-5fTt0sIi5k",
+          "title": "4 Shirk Destroys All Deeds"
+        },
+        {
+          "id": "T6mV9LZg3-A",
+          "title": "3 Protecting Faith"
+        },
+        {
+          "id": "rMM0_jnKp_s",
+          "title": "2 Loss of Faith Wipes Out All Previous Good Deeds"
+        },
+        {
+          "id": "v0-UxXo6Myo",
+          "title": "Some Sins Are Forgiven Through One Good Deed"
+        },
+        {
+          "id": "HI2HCqXihkw",
+          "title": "Friday Sermon: Protection of Faith 13"
+        },
+        {
+          "id": "aqmZJ6R0i4s",
+          "title": "7 Sayings of Hazrat Ali Hujwiri: Walking on Fire Is Easier Than Practicing What You Know"
+        },
+        {
+          "id": "G0iFm_qkf4M",
+          "title": "باطل پر رضامندی بھی باطل ہی ہے | حق کے ساتھ کھڑے رہیں #shorts"
+        },
+        {
+          "id": "q6nmV3XbxBg",
+          "title": "5 Sayings of Hazrat Ali Hajveri about inner purity"
+        },
+        {
+          "id": "Jpj8ZbbdJEw",
+          "title": "The Superiority of Lahore Over Other Cities"
+        },
+        {
+          "id": "t_-3_5xng9Q",
+          "title": "3 The Lineage of Hazrat Syed Ali Hujwiri"
+        },
+        {
+          "id": "wwNe-VTCxWU",
+          "title": "The Hadith of the Mujaddid of Every Century"
+        },
+        {
+          "id": "hE4YmDZ5Rnw",
+          "title": "The Status of Allah's Righteous Servants"
+        },
+        {
+          "id": "y4Usn7EefRk",
+          "title": "11 Signs of the Righteous Servants of Allah"
+        },
+        {
+          "id": "rGxD9xdhJag",
+          "title": "12 The Friendship of Righteous People Will Last on the Day of Judgment"
+        },
+        {
+          "id": "33YfQwuiO3g",
+          "title": "10 Saints Who Explained the Quran"
+        },
+        {
+          "id": "wxN2D3QgA50",
+          "title": "9 The Warning Against Enmity Towards a Wali"
+        },
+        {
+          "id": "sxs-B3d2r00",
+          "title": "Friday Sermon: Sayyid Ali Hujwiri (RA) | Knowledge, Action, and Self-Purification"
+        },
+        {
+          "id": "bi3eILdKXuE",
+          "title": "8 Keep an eye on your children's friendships"
+        },
+        {
+          "id": "_jtYZxsMzKM",
+          "title": "7 Differences between Companions and Non-Companions"
+        },
+        {
+          "id": "Qc1ZF-Yvsd0",
+          "title": "6 Ways to Judge a Person by Their Friends"
+        },
+        {
+          "id": "TXPPAtlzskQ",
+          "title": "5 Sayings of the Holy Prophet (PBUH) Regarding Good Company"
+        },
+        {
+          "id": "S_HhuvPNX0g",
+          "title": "4 The Quranic Command for Righteous Company"
+        },
+        {
+          "id": "hnfk878IM-s",
+          "title": "3 The Need for Good Company"
+        },
+        {
+          "id": "goJG6voBDUI",
+          "title": "Overcoming Bad Desires | The Path to Self-Correction #shorts"
+        },
+        {
+          "id": "adWIDDd-_80",
+          "title": "1. Spiritual Ailments"
+        },
+        {
+          "id": "3s-VxgBWLxk",
+          "title": "Qualities of Those Who Will Enter Paradise Without Reckoning | Islamic Bayan #shorts"
+        },
+        {
+          "id": "nyPAHrAUvlE",
+          "title": "Taking omens from birds is Shirk | The reality of superstition #shorts"
+        },
+        {
+          "id": "TBs-LoCvpFY",
+          "title": "The Warning Against Believing Fortune Tellers | In Light of Hadith #shorts"
+        },
+        {
+          "id": "eaxJqOUNzN0",
+          "title": "The Reality of Bad Omens | A Reformative Discourse in Light of Hadith #shorts"
+        },
+        {
+          "id": "Zx0inrN-TdI",
+          "title": "The Command Not to Curse Time | A Reformative Message in the Light of Hadith #shorts"
+        },
+        {
+          "id": "cxwXvrgTAPk",
+          "title": "خطبہ جمعہ: نیک صحبت کے اثرات | اچھی صحبت کیوں ضروری ہے؟"
+        },
+        {
+          "id": "g55_hB1BiXU",
+          "title": "Why is the month of Safar considered unlucky? | What is the reality? #shorts"
+        },
+        {
+          "id": "ROre_dVm690",
+          "title": "History of looting in Safar after the sacred months | The reality of the month of Safar #shorts"
+        },
+        {
+          "id": "UY__rCCSws0",
+          "title": "The Prophet's ﷺ Command | The Reality of Superstitions about the Month of Safar #shorts"
+        },
+        {
+          "id": "9naWtIUhvHA",
+          "title": "What is the teaching of Islam? | Trust in God instead of superstitions #shorts"
+        },
+        {
+          "id": "aAXUmuQC7pg",
+          "title": "Superstitions are Un-Islamic | The Truth About Safar #shorts"
+        },
+        {
+          "id": "KNG76E-KgIs",
+          "title": "Defending Those Who Consume Illicit Wealth is Also a Crime | Reformative Statement #shorts"
+        },
+        {
+          "id": "SkJ480RMZkA",
+          "title": "Eating Others' Wealth is a Grave Sin | The Severity of Human Rights #shorts"
+        },
+        {
+          "id": "JhCcRF5n1Ds",
+          "title": "Good News for Those Who Fear God | The Virtue of Piety #shorts"
+        },
+        {
+          "id": "kVkomVODDnc",
+          "title": "When the Love of Wealth Blurs the Line Between Halal and Haram | An Admonitory Message"
+        },
+        {
+          "id": "N-wFIgv_OoU",
+          "title": "The Fate of the Man Who Stole from the Spoils of War | A Cautionary Tale #shorts"
+        },
+        {
+          "id": "COQ8U_57Xoc",
+          "title": "The Consequences of Betraying Spoils of War | The Importance of Trustworthiness #shorts"
+        },
+        {
+          "id": "tz8jq_EGrOU",
+          "title": "The Verdict on Those Who Usurp Public Rights | The Significance of Human Rights #shorts"
+        },
+        {
+          "id": "3gVmN9olTME",
+          "title": "Friday Sermon: The Month of Safar, Superstitions and Reality"
+        },
+        {
+          "id": "kfYuIoDbSAo",
+          "title": "Allah can forgive sins, but not the rights of people #Repentance #Necessary"
+        },
+        {
+          "id": "p-xwspEiTR0",
+          "title": "Taking bribes for public services #shorts"
+        },
+        {
+          "id": "xMtTlJxnfQg",
+          "title": "Be Careful When Purchasing for the Office #shorts"
+        },
+        {
+          "id": "rMSqlV24nxg",
+          "title": "Corruption and the Islamic Perspective #Sharia #HalalHaram"
+        },
+        {
+          "id": "2i8huCc81a0",
+          "title": "Condemning Corruption | Importance of Integrity and Honesty in Islam | Friday Sermon"
+        },
+        {
+          "id": "XjITirB5z6M",
+          "title": "Hazrat Abu Hurairah Washed Hazrat Hussain's Feet #Respect #IslamicStories #shorts"
+        },
+        {
+          "id": "Mqo1I-3tvXI",
+          "title": "The Great Tribute to Hazrat Abbas (RA) #Bukhari #shorts"
+        },
+        {
+          "id": "DJfZK7sg7JQ",
+          "title": "خطبہ جمعہ: ماحولیات اور شریعت"
+        },
+        {
+          "id": "O8EAGAAb190",
+          "title": "What Umar (RA) Gave to the Ahl al-Bayt #Islam #Sharia #shorts"
+        },
+        {
+          "id": "Y1J5V_aMRkU",
+          "title": "Family Ties Between the Descendants of Hazrat Hussain and Hazrat Usman #IslamicHistory #shorts"
+        },
+        {
+          "id": "ANbN5PkIrLk",
+          "title": "Marriage of Hazrat Umar (RA) to the daughter of Hazrat Ali (RA) #IslamicHistory #HazratUmar #shorts"
+        },
+        {
+          "id": "iaLCv4bTKbY",
+          "title": "Hazrat Ali (RA) takes care of Hazrat Abu Bakr's (RA) son #IslamicBond #HazratAli #shorts"
+        },
+        {
+          "id": "31mor2G2jK4",
+          "title": "حضرت ابو بکر کی بیوہ سے حضرت علی کا نکاح - #IslamicHistory #SahabaKaram #shorts"
+        },
+        {
+          "id": "6OAKOTFJTdw",
+          "title": "The wife of Hazrat Abu Bakr Siddiq performed the ghusl of Hazrat Fatima - #IslamicHistory #Sahaba..."
+        },
+        {
+          "id": "B2nYpLdgXyU",
+          "title": "Abu Bakr’s Love for Hasan #IslamicPersonalities #Love #shorts"
+        },
+        {
+          "id": "sNfgukuZ6aQ",
+          "title": "Both Love and Deeds Are Essential #Islam #Faith #Prophet #shorts"
+        },
+        {
+          "id": "q-8sj_EF5TM",
+          "title": "A Shining Example of Gratitude and Patience - Hazrat Hussain AS #AhleBait #Virtue #shorts"
+        },
+        {
+          "id": "IydNjBe5oAw",
+          "title": "Imam Hussain did not miss prayer in the midst of war #Karbala #YaHussain #shorts"
+        },
+        {
+          "id": "HttxFRc-gDo",
+          "title": "Sahaba aur Ahl-e-Bait ke Ta'alluqat | Khutba-e-Juma"
+        },
+        {
+          "id": "HlDdgkYwoRg",
+          "title": "The Eternal Decision Between Truth and Falsehood #Husain #Martyrdom #shorts"
+        },
+        {
+          "id": "DOo0rZDohSk",
+          "title": "The most beautiful flowers in the world #HazratHasanHussain #shorts"
+        },
+        {
+          "id": "ZG_C0JZowpY",
+          "title": "The Prophet Muhammad's (PBUH) act of lengthening his prostration #shorts"
+        },
+        {
+          "id": "b_z_lLZaIUY",
+          "title": "Hasan and Husayn are the leaders of the youth of Paradise #shorts"
+        },
+        {
+          "id": "PfxAPNucb50",
+          "title": "The Prophet Muhammad's (PBUH) Special Affection for Imam Hasan and Imam Hussain #shorts"
+        },
+        {
+          "id": "Pfy4vD1QLuw",
+          "title": "Love for the Ahl al-Bayt is Love for the Prophet ﷺ #AhlulBayt #Hadith #shorts"
+        },
+        {
+          "id": "O4hw2ZooWe8",
+          "title": "The Prophet's (PBUH) Naming of Imam Hassan and Imam Hussain #shorts"
+        },
+        {
+          "id": "7J5VoNr3mGQ",
+          "title": "The Prophet Muhammad's (PBUH) giving of Ghutti to Imam Hassan and Imam Hussain #shorts"
+        },
+        {
+          "id": "lG_E4DdrPCo",
+          "title": "When were Hazrat Hasan and Husayn (may Allah be pleased with them) born? #shorts"
+        },
+        {
+          "id": "0O040b5xdWA",
+          "title": "Good News for Those Who Love Allah and the Prophet (PBUH) #shorts"
+        },
+        {
+          "id": "JL70Vp2UeA8",
+          "title": "Both Sunnis and Shias should know this truth #AhleBait #Islam #shorts"
+        },
+        {
+          "id": "SynGWPJ8cL0",
+          "title": "Prophet Muhammad's (PBUH) Prayer for Hassan and Hussain #Islamic #Dua #shorts"
+        },
+        {
+          "id": "MjH_uyjDGF4",
+          "title": "Prophet Muhammad ke Ahl ke Buland Maqaam!"
+        },
+        {
+          "id": "dfQa4YVD5iw",
+          "title": "Reforms of Umar #IslamicReforms #UmarFarooq #shorts"
+        },
+        {
+          "id": "9UJAyoPcfGo",
+          "title": "جدید نظام عدل کی بنیاد حضرت عمر نے رکھی #islam #shorts"
+        },
+        {
+          "id": "o0VJjU33vVA",
+          "title": "عمر فاروق کی شفاف حکومت کا راز #امانت #انصاف #shorts"
+        },
+        {
+          "id": "l6L7v9dE6CI",
+          "title": "Faruqi Justice: When the Caliph Established Prisons #hazratumar #justice #history"
+        },
+        {
+          "id": "VLUhhl3O_Co",
+          "title": "جب جج نے خلیفہ کے خلاف فیصلہ سنایا #history #justice #viral"
+        },
+        {
+          "id": "iQX9NwJAhj0",
+          "title": "دنیا کا سب سے پہلا آزاد عدالتی نظام! #shorts #islamicreminders #judiciary"
+        },
+        {
+          "id": "W02svPZ4CRs",
+          "title": "کرپشن کا خاتمہ کرنے والا پہلا تاریخی قانون #islamic #history #shorts"
+        },
+        {
+          "id": "jFvtUPbWR0o",
+          "title": "Hazrat Umar (RA) Ke Intikhab (Selection) Ka Tareeqa #shorts #hazratumar"
+        },
+        {
+          "id": "VvjtclN3_tk",
+          "title": "Hazrat Umar r.a ne baitul maal ke oont ke sath kya kiya? #shorts #hazratumar"
+        },
+        {
+          "id": "lJOL2e4Szm0",
+          "title": "Hazoor Ne Hazrat Umar Ke Liye Kya Farmaya? #shorts #bayan"
+        },
+        {
+          "id": "ioO9I9F3GxI",
+          "title": "Sirf saaf kirdar wale hi apna ehtasaab kar sakte hain #Ehtasaab #Honesty #Shorts"
+        },
+        {
+          "id": "1XDjLddSYnU",
+          "title": "Hazrat Usman Aur Oont Ka Waqia #islamic #shorts"
+        },
+        {
+          "id": "mA2Gf8glcR0",
+          "title": "Aisa khauf-e-khuda jo humare paas nahi #islamicstatus #khudakhofi #shorts"
+        },
+        {
+          "id": "bXbwPg9rYaI",
+          "title": "Asal Masawat kya ha? #islamic #knowledge #shorts"
+        },
+        {
+          "id": "7sJoG0OaZh4",
+          "title": "Hazrat Umar K Dore Hakoomat  | Jummah Khutbah #friday"
+        },
+        {
+          "id": "Yyyiua8IRlc",
+          "title": "Qayamat ki wo nishani jo shuru ho chuki hai #shorts"
+        },
+        {
+          "id": "oJ2F6sQq3xE",
+          "title": "Deen Haasil Karne Walon Ki Azmat #shorts"
+        },
+        {
+          "id": "j4oPLp744a8",
+          "title": "The ultimate sacrifice for a single Hadith #hadith #islam #faith #shorts"
+        },
+        {
+          "id": "LS173P457lc",
+          "title": "The Prophet's reaction to the condition of the Companions of the Suffah #shorts #islamicstory #ma..."
+        },
+        {
+          "id": "h4LmEO0reXQ",
+          "title": "The food that the Companions of the Suffah used to get #shorts #history #islamic"
+        },
+        {
+          "id": "yXOBY8-a6jg",
+          "title": "The Group Dedicated to Learning Religion #islamicvideo #shorts #knowledge"
+        },
+        {
+          "id": "f5YgyvVeJB8",
+          "title": "Importance of learning religious knowledge | Jummah Khutbah | Mufti Shahid Mushtaq #shorts"
+        },
+        {
+          "id": "mKOEtuDl7AI",
+          "title": "The words of ignorance are eliminated | Full sermon in the link | Mufti Shahid Mushtaq #shorts"
+        },
+        {
+          "id": "0cqY-mzAeWg",
+          "title": "قرآن میں “وَلَیَالِّ عَشْرٍ “ سے مراد کیا ہے؟ | مکمل خطبہ لنک میں | Mufti Shahid Mushtaq #shorts"
+        },
+        {
+          "id": "O561qIPT8bw",
+          "title": "مستحقِ زکوٰۃ پر قربانی نہیں | مکمل خطبہ لنک میں | Mufti Shahid Mushtaq #shorts"
+        },
+        {
+          "id": "YUx9F2v-bao",
+          "title": "حضور صلی اللہ علیہ وسلم کی مدینہ  قیام میں ہر سال قربانی  | مکمل خطبہ لنک میں | Mufti Shahid #shorts"
+        },
+        {
+          "id": "Ud81c3x54cc",
+          "title": "قربانی کے بارے میں حضور صلی اللہ علیہ وسلم کا فرمان | مکمل خطبہ لنک میں | Mufti Shahid #shorts"
+        },
+        {
+          "id": "2rsbOAEBA3A",
+          "title": "عشرہ ذی الحج میں صحابہ کا عمل | مکمل خطبہ لنک میں | Mufti Shahid Mushtaq #shorts"
+        },
+        {
+          "id": "eRSZk-D8igA",
+          "title": "عشرہ ذی الحج میں بال کٹانا | مکمل خطبہ لنک میں | Mufti Shahid Mushtaq #shorts"
+        },
+        {
+          "id": "Xd5HhcpuOZE",
+          "title": "یومِ عرفہ کا روزہ | مکمل خطبہ لنک میں | Mufti Shahid Mushtaq #shorts"
+        },
+        {
+          "id": "ok7MyXvcya8",
+          "title": "عشرہ ذی الحج میں روزہ رکھنا | مکمل خطبہ لنک میں | Mufti Shahid Mushtaq #shorts"
+        },
+        {
+          "id": "w24ima5f8M0",
+          "title": "عشرہ ذی الحج میں تکبیر و تحمید زیادہ پڑھیں | مکمل خطبہ لنک میں | Mufti Shahid Mushtaq #shorts"
+        },
+        {
+          "id": "VCB1SAK8Rmo",
+          "title": "خطبۂ حجۃ الوداع | Jummah Khutbah | Mufti Shahid Mushtaq #shorts"
+        },
+        {
+          "id": "hmbnPhnYATk",
+          "title": "ذی الحجہ میں غفلت | مکمل خطبہ لنک میں | Mufti Shahid Mushtaq #shorts"
+        },
+        {
+          "id": "rys8hrzqoZw",
+          "title": "ذی الحجہ کے پہلے دس دنوں کی عبادت | مکمل خطبہ لنک میں | Mufti Shahid Mushtaq #shorts"
+        },
+        {
+          "id": "42e3B9AKxak",
+          "title": "ذی الحج کا پہلا عشرہ عبادات کا مجموعہ | مکمل خطبہ لنک میں | Mufti Shahid Mushtaq #shorts"
+        },
+        {
+          "id": "gQDL2p6WOhk",
+          "title": "ذی الحجہ کے پہلے عشرے کی فضیلت | Jummah Khutbah | Mufti Shahid Mushtaq #shorts"
+        },
+        {
+          "id": "BvR2dZ_hwxA",
+          "title": "حلال کمائیں | Jummah Khutbah | Mufti Shahid Mushtaq"
         }
       ]
     }
@@ -3104,6 +3936,94 @@ window.videoLibrary = {
         {
           "id": "03XF-RuRi_M",
           "title": "The Prophet's (PBUH) Fear of Allah"
+        },
+        {
+          "id": "Epe9hIqQsuA",
+          "title": "2 Prophet Musa's Natural Fear of the Snake"
+        },
+        {
+          "id": "SylhmdC-dhM",
+          "title": "Surah Taha Verses 72-76 | The Sweetness of Faith"
+        },
+        {
+          "id": "Lxt-NLQ2fzU",
+          "title": "The Staff Turning into a Snake | The Miracle of Prophet Musa (AS) #shorts"
+        },
+        {
+          "id": "aTy5znPZx70",
+          "title": "2 The Staff of Prophet Moses"
+        },
+        {
+          "id": "pLv5lqfn2m4",
+          "title": "Surah Taha Verse 70-71 | The Conversion of the Magicians"
+        },
+        {
+          "id": "Dr2lLqfMFSI",
+          "title": "Believing in the teachings of the Prophet ﷺ | An essential requirement of faith #shorts"
+        },
+        {
+          "id": "dzjKUfPptsc",
+          "title": "Surah Taha Verses 63-69 | The Arrival of the Magicians to Compete Against Prophet Musa (AS)"
+        },
+        {
+          "id": "nFtIRvKiaUU",
+          "title": "4 The command to pray to Prophet Moses (peace be upon him)"
+        },
+        {
+          "id": "vjnuPVLTQ7Y",
+          "title": "3 The Gift of Prophethood to Moses (PBUH)"
+        },
+        {
+          "id": "m1QSr7Iq-6M",
+          "title": "1. Allah's Conversation with Prophet Musa"
+        },
+        {
+          "id": "67rMQooOpgQ",
+          "title": "Surah Taha Verses 56-62 | Pharaoh Confronts Prophet Musa (AS)"
+        },
+        {
+          "id": "jPsPrevsYy8",
+          "title": "سورہ طہ آیت نمبر 51-55 | حضرت موسیٰ علیہ السلام کا فرعون کو جواب"
+        },
+        {
+          "id": "RfUHXow8r6E",
+          "title": "سورۃ طہ آیات 47 تا 50 | فرعون کے سامنے دعوتِ حق"
+        },
+        {
+          "id": "EYfIk0EHVSc",
+          "title": "Surah Taha, Verses 45-46 | Human Desires and the Scope of Causality"
+        },
+        {
+          "id": "0wu5khernyk",
+          "title": "سورۃ طہ آیات 42 تا 44 | تبلیغ کی ذمّہ داری پوری کرنا"
+        },
+        {
+          "id": "CRt-5zT-G3Y",
+          "title": "سورۃ طہ آیات 40 تا 41 | حضرت موسیٰ علیہ السلام کو واپس والدہ تک پہنچانا"
+        },
+        {
+          "id": "qA_nXE0y1zc",
+          "title": "Surah Taha Verses 29-39 | The Acceptance of Prophet Musa's (AS) Supplication"
+        },
+        {
+          "id": "BnlFVcxEAUk",
+          "title": "سورۃ طہ آیات 25 تا 28 | حضرت موسیٰ علیہ السلام کی دعا"
+        },
+        {
+          "id": "daPmZ_iPvj4",
+          "title": "Surah Taha Verses 19-24 | The Miracle of Prophet Musa's (AS) Staff Turning into a Snake"
+        },
+        {
+          "id": "rjS_9_fmkLI",
+          "title": "Surah Taha Verses 15 to 18 | Prophet Musa (AS) Conversing with Allah Almighty"
+        },
+        {
+          "id": "rvePUfm4nn4",
+          "title": "Surah Taha, Verses 9 to 14 | The Return of Prophet Musa (AS) from Madyan"
+        },
+        {
+          "id": "MmyEok_oTSY",
+          "title": "سورۃ طہ آیات 1 تا 8 | سورۃ کا تعارف اور اللہ تعالیٰ کا عرش پر مستوی ہونا"
         }
       ]
     },
