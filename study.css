@@ -16,9 +16,24 @@
 #study button:hover, #study button[aria-pressed=true] { background: #def1e7; border-color: #53896d; }
 #study .study-play, #study-resume button { color: white; background: var(--green-deep); }
 #study-resume button { padding: 18px; text-align: left; width: 100%; margin-bottom: 18px; border-left: 5px solid var(--gold); }
-.study-tools { margin-bottom: 12px; }
-.study-tools select, .study-tools input { flex: 1 1 240px; min-width: 0; }
-#study-progress { width: 100%; height: 12px; accent-color: var(--green-deep); margin: 6px 0 18px; }
+.study-tools {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch; margin-bottom: 12px;
+}
+.study-tools + .study-tools { grid-template-columns: calc(50% - 5px) minmax(0, 1fr) auto; }
+@media (max-width: 720px) {
+  .study-tools + .study-tools { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #study-reset { grid-column: 1 / -1; }
+}
+.study-tools > * { box-sizing: border-box; min-width: 0; width: 100%; }
+#study .study-tools select {
+  appearance: none; padding-right: 40px; text-overflow: ellipsis;
+  background: white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M3 6l5 5 5-5' fill='none' stroke='%23234736' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 14px center;
+}
+@media (forced-colors: active) {
+  #study .study-tools select { appearance: auto; background-image: none; }
+}
+#study-progress { display: block; width: 100%; height: 12px; accent-color: var(--green-deep); margin: 6px 0 18px; }
 #study-count, #study-message, #study small { font-size: .9rem; font-weight: 700; }
 #study small { color: #526958; }
 #study-results article, #study-player {
@@ -33,6 +48,7 @@
 .study-audio { height: 135px; }
 #study-more { width: 100%; }
 @media (max-width: 540px) {
+  .study-tools, .study-tools + .study-tools { grid-template-columns: minmax(0, 1fr); }
   #study-results article { grid-template-columns: 1fr; padding: 14px; }
   #study .study-actions button { flex: 1 auto; padding-inline: 6px; }
 }
