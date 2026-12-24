@@ -1133,6 +1133,10 @@ window.videoLibrary = {
       "playlistId": "PLdujDev9jtVZm37FyiWT_bX7Pt24b7gam",
       "videos": [
         {
+          "id": "NAoQsjaNVyE",
+          "title": "3 The Prophet ﷺ's Mention of Hazrat Abu Bakr's Favors"
+        },
+        {
           "id": "9n5SLI3_03E",
           "title": "How did four generations of Hazrat Abu Bakr Siddiq (RA) become Companions? | A unique historical ..."
         },
@@ -2253,6 +2257,13 @@ window.videoLibrary = {
       "playlistId": "PLdujDev9jtVYtRi2Ef_X85JaqfhMPT0Ai",
       "videos": [
         {
+          "id": "7r7D0uMFA1Q",
+          "title": "4 Daily Habits That Bring You Closer to Allah | Shukr, Dhikr, Obedience & Tawbah #shorts",
+          "categories": [
+            "faith"
+          ]
+        },
+        {
           "id": "vMNhEjWF-fU",
           "title": "Every Breath Is a Mercy From Allah | The Fragility of Man & The Power of Repentance #shorts",
           "categories": [
@@ -3262,6 +3273,10 @@ window.videoLibrary = {
       "status": "Current",
       "playlistId": "PLCEeq50AaFxI",
       "videos": [
+        {
+          "id": "Hprg2OlFMIM",
+          "title": "اللہ تعالیٰ کا کوئی شریک کیوں نہیں؟ | توحید، حسنِ اخلاق اور شیطان سے پناہ | سورۃ المؤمنون 91 تا 98"
+        },
         {
           "id": "1-giVm8V-Jc",
           "title": "Who is the Real Owner of the Universe? | Arguments for Tawheed and the Hereafter | Surah Al-Mu'mi..."
