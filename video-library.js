@@ -1133,6 +1133,14 @@ window.videoLibrary = {
       "playlistId": "PLdujDev9jtVZm37FyiWT_bX7Pt24b7gam",
       "videos": [
         {
+          "id": "AfHly0wtglI",
+          "title": "5. Hazrat Abu Bakr Siddiq (RA) freeing Hazrat Bilal Habshi (RA)"
+        },
+        {
+          "id": "W_2HJq6SPIk",
+          "title": "4 Praise of Hazrat Abu Bakr Siddique RA in the Quran"
+        },
+        {
           "id": "NAoQsjaNVyE",
           "title": "3 The Prophet ﷺ's Mention of Hazrat Abu Bakr's Favors"
         },
