@@ -1133,6 +1133,14 @@ window.videoLibrary = {
       "playlistId": "PLdujDev9jtVZm37FyiWT_bX7Pt24b7gam",
       "videos": [
         {
+          "id": "DhEmr7txRGo",
+          "title": "Why Is Protecting Your Tongue Important? Even One Word Can Cause Destruction! | Friday Sermon"
+        },
+        {
+          "id": "uz1DNUBYUsc",
+          "title": "6 Hazrat Ali (RA) describing the virtues of Abu Bakr and Umar (RA)"
+        },
+        {
           "id": "AfHly0wtglI",
           "title": "5. Hazrat Abu Bakr Siddiq (RA) freeing Hazrat Bilal Habshi (RA)"
         },
