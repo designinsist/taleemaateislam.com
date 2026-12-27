@@ -1133,6 +1133,18 @@ window.videoLibrary = {
       "playlistId": "PLdujDev9jtVZm37FyiWT_bX7Pt24b7gam",
       "videos": [
         {
+          "id": "gbuJE0AYOYU",
+          "title": "Surah Al-Anbya, Verses 105–108"
+        },
+        {
+          "id": "aouAeXxCCYk",
+          "title": "8 The Command Regarding Helping Needy Relatives"
+        },
+        {
+          "id": "ghM2Zjqo_Uc",
+          "title": "7 The Importance of Zakat and Sadaqah"
+        },
+        {
           "id": "DhEmr7txRGo",
           "title": "Why Is Protecting Your Tongue Important? Even One Word Can Cause Destruction! | Friday Sermon"
         },
