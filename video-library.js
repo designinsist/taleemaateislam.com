@@ -1133,6 +1133,10 @@ window.videoLibrary = {
       "playlistId": "PLdujDev9jtVZm37FyiWT_bX7Pt24b7gam",
       "videos": [
         {
+          "id": "3WtPexZfVYg",
+          "title": "9 Hazrat Abu Bakr Siddiq (RA) is entitled to all eight gates of Paradise"
+        },
+        {
           "id": "gbuJE0AYOYU",
           "title": "Surah Al-Anbya, Verses 105–108"
         },
