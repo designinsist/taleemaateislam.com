@@ -1133,6 +1133,10 @@ window.videoLibrary = {
       "playlistId": "PLdujDev9jtVZm37FyiWT_bX7Pt24b7gam",
       "videos": [
         {
+          "id": "jQ2TX4N0Zyw",
+          "title": "10 The Companionship of the Prophet ﷺ during the Journey of Migration"
+        },
+        {
           "id": "3WtPexZfVYg",
           "title": "9 Hazrat Abu Bakr Siddiq (RA) is entitled to all eight gates of Paradise"
         },
@@ -2289,6 +2293,13 @@ window.videoLibrary = {
       "playlistId": "PLdujDev9jtVYtRi2Ef_X85JaqfhMPT0Ai",
       "videos": [
         {
+          "id": "9_EZe8sKrMw",
+          "title": "The Power of Making Du‘a for Someone in Secret | A Beautiful Hadith #shorts",
+          "categories": [
+            "faith"
+          ]
+        },
+        {
           "id": "7r7D0uMFA1Q",
           "title": "4 Daily Habits That Bring You Closer to Allah | Shukr, Dhikr, Obedience & Tawbah #shorts",
           "categories": [
@@ -3305,6 +3316,10 @@ window.videoLibrary = {
       "status": "Current",
       "playlistId": "PLCEeq50AaFxI",
       "videos": [
+        {
+          "id": "DGODX1TaDVo",
+          "title": "اہلِ ایمان کا مذاق اڑانے والوں کا انجام کیا ہوگا؟ | سورۃ المؤمنون 109 تا 114"
+        },
         {
           "id": "Hprg2OlFMIM",
           "title": "اللہ تعالیٰ کا کوئی شریک کیوں نہیں؟ | توحید، حسنِ اخلاق اور شیطان سے پناہ | سورۃ المؤمنون 91 تا 98"
