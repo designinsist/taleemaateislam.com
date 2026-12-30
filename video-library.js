@@ -1133,6 +1133,10 @@ window.videoLibrary = {
       "playlistId": "PLdujDev9jtVZm37FyiWT_bX7Pt24b7gam",
       "videos": [
         {
+          "id": "8TTimQ4iR1Y",
+          "title": "1 The Honor of Human Caliphate"
+        },
+        {
           "id": "jQ2TX4N0Zyw",
           "title": "10 The Companionship of the Prophet ﷺ during the Journey of Migration"
         },
@@ -3323,6 +3327,10 @@ window.videoLibrary = {
       "status": "Current",
       "playlistId": "PLCEeq50AaFxI",
       "videos": [
+        {
+          "id": "moU8e_ijM54",
+          "title": "کیا انسان کو بے مقصد پیدا کیا گیا؟ | سورۃ المؤمنون 115 تا 118 | زندگی کا مقصد"
+        },
         {
           "id": "DGODX1TaDVo",
           "title": "اہلِ ایمان کا مذاق اڑانے والوں کا انجام کیا ہوگا؟ | سورۃ المؤمنون 109 تا 114"
