@@ -31,14 +31,14 @@ def import_audio(source, current, date, listing):
     start = source.index('<article class="surah-card updating"')
     end = source.index('</article>', start)
     section = source[start:end]
-    prefix = re.escape('Ayah (' + name + ') ')
-    ranges = re.findall(prefix + r'(\d+)-(\d+)</div>', section)
-    last = int(ranges[-1][1]) if ranges else 0
+    prefix = r'Ayah \((?:Surah )?' + re.escape(name) + r'\) '
+    ranges = re.findall(prefix + r'(\d+)(?:-(\d+))?</div>', section)
+    last = int(ranges[-1][1] or ranges[-1][0]) if ranges else 0
     rows, cards, pending = [], [], []
     for item in listing:
-        match = re.fullmatch(prefix + r'(\d+)-(\d+)(?: M)?\.mp3', item['name'], re.I)
+        match = re.fullmatch(prefix + r'(\d+)(?:-(\d+))?(?: M)?\.mp3', item['name'], re.I)
         if match and item['id'] not in source:
-            pending.append((*map(int, match.groups()), item['id']))
+            pending.append((int(match[1]), int(match[2] or match[1]), item['id']))
     for first, final, file_id in sorted(pending):
         if first != last + 1 or final < first or not re.fullmatch(r'[\w-]{15,}', file_id):
             raise ValueError('Review audio range or duplicate for ' + name)
@@ -47,9 +47,10 @@ def import_audio(source, current, date, listing):
             if response.headers.get_content_type() != 'audio/mpeg':
                 raise ValueError('Check public access for ' + file_id)
         last = final
+        verses = str(first) if first == final else f'{first}-{final}'
         rows.append(f'''
                 <div class="audio-row">
-                  <div class="audio-label">Ayah ({name}) {first}-{final}</div>
+                  <div class="audio-label">Ayah ({name}) {verses}</div>
                   <div class="lazy-player" data-id="{file_id}">
                     <button class="play-btn" onclick="loadPlayer(this)">▶ Play Audio</button>
                   </div>
@@ -58,7 +59,7 @@ def import_audio(source, current, date, listing):
             <span class="update-date">{date.strftime('%B')} {date.day}, {date.year}</span>
             <div>
               <h2>New Surah {html.escape(name, quote=False)} Audio Lesson</h2>
-              <p>Listen to the explanation of verses {first}–{final}.</p>
+              <p>Listen to the explanation of {'verse' if first == final else 'verses'} {verses.replace('-', '–')}.</p>
             </div>
             <a class="update-link" href="dars-e-quran.html">Listen</a>
           </article>

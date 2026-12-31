@@ -1133,6 +1133,14 @@ window.videoLibrary = {
       "playlistId": "PLdujDev9jtVZm37FyiWT_bX7Pt24b7gam",
       "videos": [
         {
+          "id": "JOT1IimXmmw",
+          "title": "4 The Amazing Divine Work of Human Creation"
+        },
+        {
+          "id": "9kV10fewPcA",
+          "title": "3 Knowledge is bestowed upon man by the grace of Allah"
+        },
+        {
           "id": "8TTimQ4iR1Y",
           "title": "1 The Honor of Human Caliphate"
         },
@@ -3321,10 +3329,23 @@ window.videoLibrary = {
   ],
   "dars-e-quran-videos.html": [
     {
+      "key": "nur",
+      "name": "Surah An-Nur",
+      "surahNo": 24,
+      "status": "Current",
+      "playlistId": "PLQhjFMs2Dslw",
+      "videos": [
+        {
+          "id": "TZdxvwRLn3Y",
+          "title": "سورۃ النور کے واضح احکام اور ان کی اہمیت | آیت نمبر 1 | درسِ قرآن"
+        }
+      ]
+    },
+    {
       "key": "muminun",
       "name": "Surah Al-Mu'minun",
       "surahNo": 23,
-      "status": "Current",
+      "status": "Complete",
       "playlistId": "PLCEeq50AaFxI",
       "videos": [
         {

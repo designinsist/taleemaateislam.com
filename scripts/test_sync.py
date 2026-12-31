@@ -1,6 +1,8 @@
 import unittest
+from datetime import date
 from unittest.mock import patch
 
+import drive_audio
 import sync
 
 
@@ -18,6 +20,18 @@ class PlaylistTests(unittest.TestCase):
         responses = [(['first'], True), (['first', 'second'], False)]
         with patch.object(sync, 'fetch_once', side_effect=responses), patch('time.sleep'):
             self.assertEqual(sync.fetch({}), responses[-1])
+
+    def test_single_verse_audio(self):
+        source = ('<article class="surah-card updating"><div class="audio-label">Ayah (An-Nur) 1</div>'
+                  '\n              </div></article>')
+        listing = [{'id': 'b' * 20, 'name': 'Ayah (An-Nur) 3-5.mp3'},
+                   {'id': 'a' * 20, 'name': 'Ayah (Surah An-Nur) 2.MP3'}]
+        with patch.object(drive_audio, 'urlopen') as opened:
+            opened.return_value.__enter__.return_value.headers.get_content_type.return_value = 'audio/mpeg'
+            result, cards = drive_audio.import_audio(source, {'name': 'Surah An-Nur'}, date(2027, 1, 1), listing)
+        self.assertIn('Ayah (An-Nur) 2</div>', result)
+        self.assertIn('Ayah (An-Nur) 3-5</div>', result)
+        self.assertIn('explanation of verse 2.', cards[1])
 
 
 if __name__ == '__main__':

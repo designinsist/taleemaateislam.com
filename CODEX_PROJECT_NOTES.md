@@ -27,7 +27,7 @@ Common steps:
    - pop the stashes back.
 4. Use Python 3.10+ with yt-dlp installed. Run `python3 scripts/sync.py` to preview all playlists, then add `--apply` to write. Use `--render --apply` to refresh metadata offline.
 5. Review partial listing warnings and retain unverified older entries. Review Latest Updates wording and new categories before manual pushes.
-6. The scheduled workflow runs at 06:15 Karachi time. For optional audio import, set GitHub Actions variable DRIVE_AUDIO_FOLDER_ID to a dedicated public folder and secret DRIVE_API_KEY to a Google Drive API key. Use filenames like Ayah (Al-Mu'minun) 60-64.MP3. Only consecutive ranges for the current Surah are imported.
+6. The scheduled workflow runs at 06:15 Karachi time. For optional audio import, set GitHub Actions variable DRIVE_AUDIO_FOLDER_ID to a dedicated public folder and secret DRIVE_API_KEY to a Google Drive API key. Use filenames like Ayah (An-Nur) 2-5.MP3, or Ayah (An-Nur) 1.MP3 for one verse. Only consecutive ranges for the current Surah are imported.
 7. Preserve and commit valid daily audio rows added by the user in `dars-e-quran.html`.
 8. Validate.
 9. Commit with a dated message.
@@ -41,7 +41,8 @@ Common steps:
 - Jummah Khutbah: `PLdujDev9jtVZm37FyiWT_bX7Pt24b7gam` -> `jummah-khutbah.html`
 - Yaqeen Ka Safar: `PLdujDev9jtVYtRi2Ef_X85JaqfhMPT0Ai` -> `yaqeen-ka-safar-shorts.html` and `daily-shorts.js`
 - Islamic Knowledge: `PLTrTk_fdnvMA` -> `islamic-knowledge.html`
-- Dars Al-Mu'minun: `PLCEeq50AaFxI` -> `dars-e-quran-videos.html` (newly created, empty as of Dec 7 2026 — check for first video on future syncs)
+- Dars An-Nur (current): `PLQhjFMs2Dslw` -> `dars-e-quran-videos.html`
+- Dars Al-Mu'minun: `PLCEeq50AaFxI` -> `dars-e-quran-videos.html`
 - Dars Al-Hajj: `PLA6KOT-d3OlQ` -> `dars-e-quran-videos.html`
 - Dars Al-Anbiya: `PLDDgYN8YRcIg` -> `dars-e-quran-videos.html`
 - Dars Taha: `PLf3p6vt-01vk` -> `dars-e-quran-videos.html`
