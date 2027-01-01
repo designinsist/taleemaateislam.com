@@ -1133,6 +1133,10 @@ window.videoLibrary = {
       "playlistId": "PLdujDev9jtVZm37FyiWT_bX7Pt24b7gam",
       "videos": [
         {
+          "id": "z6B9Gr2DQYs",
+          "title": "6 Forgetting everything after knowing it all by God’s command"
+        },
+        {
           "id": "JOT1IimXmmw",
           "title": "4 The Amazing Divine Work of Human Creation"
         },
@@ -5203,6 +5207,10 @@ window.videoLibrary = {
       "name": "Quran Urdu Translation",
       "playlistId": "PLDd64bTnmNGE",
       "videos": [
+        {
+          "id": "Pz9QXTwUeIU",
+          "title": "Surah Al-Anbya, Verses 109-112"
+        },
         {
           "id": "xfXF9zERRlQ",
           "title": "Surah Al-Anbiya Verses 101–104 | Urdu Translation"
