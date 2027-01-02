@@ -2309,6 +2309,13 @@ window.videoLibrary = {
       "playlistId": "PLdujDev9jtVYtRi2Ef_X85JaqfhMPT0Ai",
       "videos": [
         {
+          "id": "efA3xAw1nlw",
+          "title": "Why is Islam the Religion of Nature? | The Effect of Virtue and Sin on the Heart | Journey of Cer...",
+          "categories": [
+            "faith"
+          ]
+        },
+        {
           "id": "zlIGK6lmxX8",
           "title": "8 Brokenhearted People",
           "categories": [
@@ -3339,6 +3346,10 @@ window.videoLibrary = {
       "status": "Current",
       "playlistId": "PLQhjFMs2Dslw",
       "videos": [
+        {
+          "id": "11tv6ILWPo4",
+          "title": "زنا کی سزا کے بارے میں قرآن کیا حکم دیتا ہے؟ | سورۃ النور آیت 2 | درسِ قرآن"
+        },
         {
           "id": "TZdxvwRLn3Y",
           "title": "سورۃ النور کے واضح احکام اور ان کی اہمیت | آیت نمبر 1 | درسِ قرآن"
